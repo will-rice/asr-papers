@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5864 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5865 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                       | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-11-25T16:41:14+00:00 | arxiv:2611.35066v1 | [A Privacy-Preserving Edge AIoT Architecture for Multi-Dialect Vietnamese Speech Recognition and Early School Violence Detection](papers/arxiv-2611-35066v1--2d885202f3c3.md)                               | arxiv  |
 | 2026-11-24T14:28:58+00:00 | arxiv:2611.32697v1 | [Cif-query bridging for audio-native asr transfer to visual speech recognition](papers/arxiv-2611-32697v1--059d376fbb6b.md)                                                                                 | arxiv  |
 | 2026-11-24T11:48:48+00:00 | arxiv:2611.32455v1 | [Phoneme-identity depth profiles do not reliably predict LoRA placement for dysarthric ASR](papers/arxiv-2611-32455v1--0c503b3405f7.md)                                                                     | arxiv  |
 | 2026-11-23T17:18:16+00:00 | arxiv:2611.31055v1 | [CAST: A Deployed Speech-to-Text Cascade for Closed Captioning of Entertainment Television](papers/arxiv-2611-31055v1--a47768b1d240.md)                                                                     | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 5864 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-10T16:42:30+00:00 | arxiv:2611.14312v1 | [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](papers/arxiv-2611-14312v1--fc5cd341898c.md)                                             | arxiv  |
 | 2026-11-10T09:43:36+00:00 | arxiv:2611.13814v1 | [Swanada: Split-Encoder Capability-Routed Conformer CTC and Sub-30 MB On-Device Speech Recognition Across Twelve Scripts](papers/arxiv-2611-13814v1--33e929f9fcf9.md)                                       | arxiv  |
 | 2026-11-10T09:41:21+00:00 | arxiv:2611.13811v1 | [Antalia-2 Mini: A 7.6-million-parameter Turkish text-to-speech model trained entirely on synthetic speech](papers/arxiv-2611-13811v1--eaba2409091b.md)                                                     | arxiv  |
-| 2026-11-10T07:37:38+00:00 | arxiv:2611.13689v1 | [Walrus Technical Report](papers/arxiv-2611-13689v1--9f5d50cc2dce.md)                                                                                                                                       | arxiv  |
 
 <!-- papers-index:end -->
 
