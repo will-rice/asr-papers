@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5865 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5870 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                                       | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-11-27T08:46:02+00:00 | arxiv:2611.37088v1 | [Babelfish: Balancing Quality and Latency in SimulST](papers/arxiv-2611-37088v1--9f4fc83cc4d1.md)                                                                                                           | arxiv  |
+| 2026-11-27T05:57:37+00:00 | arxiv:2611.36942v1 | [Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces](papers/arxiv-2611-36942v1--d6300c1ebf03.md)                                                 | arxiv  |
+| 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                                                | arxiv  |
+| 2026-11-27T03:33:53+00:00 | arxiv:2611.36848v1 | [Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B](papers/arxiv-2611-36848v1--ba7e69d63b00.md)                                                        | arxiv  |
+| 2026-11-26T17:11:12+00:00 | arxiv:2611.36405v1 | [Efficient domain-adaptation of Whisper on resource constrained devices](papers/arxiv-2611-36405v1--732e547ce855.md)                                                                                        | arxiv  |
 | 2026-11-25T16:41:14+00:00 | arxiv:2611.35066v1 | [A Privacy-Preserving Edge AIoT Architecture for Multi-Dialect Vietnamese Speech Recognition and Early School Violence Detection](papers/arxiv-2611-35066v1--2d885202f3c3.md)                               | arxiv  |
 | 2026-11-24T14:28:58+00:00 | arxiv:2611.32697v1 | [Cif-query bridging for audio-native asr transfer to visual speech recognition](papers/arxiv-2611-32697v1--059d376fbb6b.md)                                                                                 | arxiv  |
 | 2026-11-24T11:48:48+00:00 | arxiv:2611.32455v1 | [Phoneme-identity depth profiles do not reliably predict LoRA placement for dysarthric ASR](papers/arxiv-2611-32455v1--0c503b3405f7.md)                                                                     | arxiv  |
@@ -38,11 +43,6 @@ The 30 most recent of 5865 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-11T16:30:22+00:00 | arxiv:2611.15691v1 | [Dynamic Block-Online Streaming ASR for Low-Resource Agglutinative Code-Switching Speech with Morphology-Aware Evaluation](papers/arxiv-2611-15691v1--3eb3d7970596.md)                                      | arxiv  |
 | 2026-11-11T13:32:32+00:00 | arxiv:2611.15464v1 | [RSE-TTS: Compact Text-to-Speech through Shared Text-Aware Reference Encoding and Generation](papers/arxiv-2611-15464v1--2cda78c6a260.md)                                                                   | arxiv  |
 | 2026-11-11T06:02:34+00:00 | arxiv:2611.15087v1 | [Scaffolding Self-Transduction with Alignment Attention Mask for Aligner-Encoder ASR](papers/arxiv-2611-15087v1--e8227925a52a.md)                                                                           | arxiv  |
-| 2026-11-11T02:33:00+00:00 | arxiv:2611.14929v1 | [Speech Tokenizers are Vulnerable: Transferable Semantic Attack and Robust Tokenizer](papers/arxiv-2611-14929v1--c5c61ebc7bdc.md)                                                                           | arxiv  |
-| 2026-11-11T02:01:29+00:00 | arxiv:2611.14908v1 | [Hy ASR 3.0 Technical Report](papers/arxiv-2611-14908v1--edb4fede5d98.md)                                                                                                                                   | arxiv  |
-| 2026-11-10T16:42:30+00:00 | arxiv:2611.14312v1 | [PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](papers/arxiv-2611-14312v1--fc5cd341898c.md)                                             | arxiv  |
-| 2026-11-10T09:43:36+00:00 | arxiv:2611.13814v1 | [Swanada: Split-Encoder Capability-Routed Conformer CTC and Sub-30 MB On-Device Speech Recognition Across Twelve Scripts](papers/arxiv-2611-13814v1--33e929f9fcf9.md)                                       | arxiv  |
-| 2026-11-10T09:41:21+00:00 | arxiv:2611.13811v1 | [Antalia-2 Mini: A 7.6-million-parameter Turkish text-to-speech model trained entirely on synthetic speech](papers/arxiv-2611-13811v1--eaba2409091b.md)                                                     | arxiv  |
 
 <!-- papers-index:end -->
 
