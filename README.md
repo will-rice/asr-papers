@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5884 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5886 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                         | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-02T23:21:47+00:00 | arxiv:2612.04743v1 | [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](papers/arxiv-2612-04743v1--94776af9b562.md)                                                                  | arxiv  |
+| 2026-12-02T14:55:08+00:00 | arxiv:2612.03953v1 | [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](papers/arxiv-2612-03953v1--3728d5f2e632.md)                                | arxiv  |
 | 2026-12-01T16:01:35+00:00 | arxiv:2612.02114v1 | [Tiny Malaysian Speech-to-Text](papers/arxiv-2612-02114v1--cfc4c973fbaf.md)                                                                                                   | arxiv  |
 | 2026-12-01T15:26:45+00:00 | arxiv:2612.02025v1 | [SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](papers/arxiv-2612-02025v1--86c89cb346da.md)                                       | arxiv  |
 | 2026-12-01T14:23:23+00:00 | arxiv:2612.01891v1 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](papers/arxiv-2612-01891v1--57ece7611dba.md)                                            | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 5884 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-21T19:47:13+00:00 | arxiv:2611.29012v1 | [From Spatial Perception to Speech Recovery: Binaural Semantic Adaptation for Spatially Grounded Multi-Talker Transcription](papers/arxiv-2611-29012v1--082f043cb955.md)      | arxiv  |
 | 2026-11-20T19:31:14+00:00 | arxiv:2611.28248v1 | [Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](papers/arxiv-2611-28248v1--42fa73ee6a14.md)                           | arxiv  |
 | 2026-11-19T20:38:34+00:00 | arxiv:2611.26796v1 | [Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams](papers/arxiv-2611-26796v1--6bebc72ad988.md)                                      | arxiv  |
-| 2026-11-19T20:10:13+00:00 | arxiv:2611.26776v1 | [What Helps Language-Model Agents Review Violent Video? A Controlled Comparison with a Human Evidence Reference](papers/arxiv-2611-26776v1--51edbda1fc74.md)                  | arxiv  |
-| 2026-11-19T19:54:35+00:00 | arxiv:2611.26759v1 | [Windchime: an Audiovisual Installation with Audio-Language Model implementations](papers/arxiv-2611-26759v1--46ff01c8fd60.md)                                                | arxiv  |
 
 <!-- papers-index:end -->
 
