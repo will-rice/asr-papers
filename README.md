@@ -9,10 +9,15 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5886 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5891 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                         | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-03T12:14:44+00:00 | arxiv:2612.05562v1 | [REMAIN: Remembering Past the Context in Streaming Egocentric Video](papers/arxiv-2612-05562v1--2f2f8ba8a759.md)                                                              | arxiv  |
+| 2026-12-03T10:17:30+00:00 | arxiv:2612.05410v1 | [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](papers/arxiv-2612-05410v1--41ae1f624a49.md)                                 | arxiv  |
+| 2026-12-03T09:07:58+00:00 | arxiv:2612.05293v1 | [Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning](papers/arxiv-2612-05293v1--93d0ac9f967e.md)                          | arxiv  |
+| 2026-12-03T08:34:04+00:00 | arxiv:2612.05245v1 | [Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training](https://arxiv.org/abs/2612.05245v1)                                                        | arxiv  |
+| 2026-12-03T07:06:47+00:00 | arxiv:2612.05123v1 | [EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation](papers/arxiv-2612-05123v1--555a718e564e.md)                           | arxiv  |
 | 2026-12-02T23:21:47+00:00 | arxiv:2612.04743v1 | [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](papers/arxiv-2612-04743v1--94776af9b562.md)                                                                  | arxiv  |
 | 2026-12-02T14:55:08+00:00 | arxiv:2612.03953v1 | [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](papers/arxiv-2612-03953v1--3728d5f2e632.md)                                | arxiv  |
 | 2026-12-01T16:01:35+00:00 | arxiv:2612.02114v1 | [Tiny Malaysian Speech-to-Text](papers/arxiv-2612-02114v1--cfc4c973fbaf.md)                                                                                                   | arxiv  |
@@ -38,11 +43,6 @@ The 30 most recent of 5886 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-24T14:28:58+00:00 | arxiv:2611.32697v1 | [Cif-query bridging for audio-native asr transfer to visual speech recognition](papers/arxiv-2611-32697v1--059d376fbb6b.md)                                                   | arxiv  |
 | 2026-11-24T11:48:48+00:00 | arxiv:2611.32455v1 | [Phoneme-identity depth profiles do not reliably predict LoRA placement for dysarthric ASR](papers/arxiv-2611-32455v1--0c503b3405f7.md)                                       | arxiv  |
 | 2026-11-23T17:18:16+00:00 | arxiv:2611.31055v1 | [CAST: A Deployed Speech-to-Text Cascade for Closed Captioning of Entertainment Television](papers/arxiv-2611-31055v1--a47768b1d240.md)                                       | arxiv  |
-| 2026-11-23T11:59:37+00:00 | arxiv:2611.30552v1 | [An Experimental Apparatus for Embodied Conversational AI: A Simple Implementation Coupling a Commercial Voice AI with an Avatar](papers/arxiv-2611-30552v1--a059843e5bd0.md) | arxiv  |
-| 2026-11-22T04:58:09+00:00 | arxiv:2611.29226v1 | [Tenlai-TTS 2.0: Continuous-Representation LLM-Based TTS System with End-to-End Training](papers/arxiv-2611-29226v1--f0a9ada4dd2a.md)                                         | arxiv  |
-| 2026-11-21T19:47:13+00:00 | arxiv:2611.29012v1 | [From Spatial Perception to Speech Recovery: Binaural Semantic Adaptation for Spatially Grounded Multi-Talker Transcription](papers/arxiv-2611-29012v1--082f043cb955.md)      | arxiv  |
-| 2026-11-20T19:31:14+00:00 | arxiv:2611.28248v1 | [Granary-v2: Scalable Multilingual Speech Data Curation for Predictable and Controllable Model Outputs](papers/arxiv-2611-28248v1--42fa73ee6a14.md)                           | arxiv  |
-| 2026-11-19T20:38:34+00:00 | arxiv:2611.26796v1 | [Efficient Conversational Multi-Talker ASR with Predicted Speaker-Agnostic Activity Streams](papers/arxiv-2611-26796v1--6bebc72ad988.md)                                      | arxiv  |
 
 <!-- papers-index:end -->
 
