@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5892 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5895 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-04T15:23:16+00:00 | arxiv:2612.07640v1 | [The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption](papers/arxiv-2612-07640v1--be5894681ff5.md)                                 | arxiv  |
+| 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                                | arxiv  |
+| 2026-12-04T11:40:00+00:00 | arxiv:2612.07338v1 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](papers/arxiv-2612-07338v1--69067d146ea5.md)                                          | arxiv  |
 | 2026-12-03T19:35:47+00:00 | arxiv:2612.06464v1 | [AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study](papers/arxiv-2612-06464v1--980d82d21c8a.md) | arxiv  |
 | 2026-12-03T12:14:44+00:00 | arxiv:2612.05562v1 | [REMAIN: Remembering Past the Context in Streaming Egocentric Video](papers/arxiv-2612-05562v1--2f2f8ba8a759.md)                                                                     | arxiv  |
 | 2026-12-03T10:17:30+00:00 | arxiv:2612.05410v1 | [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](papers/arxiv-2612-05410v1--41ae1f624a49.md)                                        | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 5892 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                         | arxiv  |
 | 2026-11-27T03:33:53+00:00 | arxiv:2611.36848v1 | [Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B](papers/arxiv-2611-36848v1--ba7e69d63b00.md)                                 | arxiv  |
 | 2026-11-26T17:11:12+00:00 | arxiv:2611.36405v1 | [Efficient domain-adaptation of Whisper on resource constrained devices](papers/arxiv-2611-36405v1--732e547ce855.md)                                                                 | arxiv  |
-| 2026-11-25T16:41:14+00:00 | arxiv:2611.35066v1 | [A Privacy-Preserving Edge AIoT Architecture for Multi-Dialect Vietnamese Speech Recognition and Early School Violence Detection](papers/arxiv-2611-35066v1--2d885202f3c3.md)        | arxiv  |
-| 2026-11-24T14:28:58+00:00 | arxiv:2611.32697v1 | [Cif-query bridging for audio-native asr transfer to visual speech recognition](papers/arxiv-2611-32697v1--059d376fbb6b.md)                                                          | arxiv  |
-| 2026-11-24T11:48:48+00:00 | arxiv:2611.32455v1 | [Phoneme-identity depth profiles do not reliably predict LoRA placement for dysarthric ASR](papers/arxiv-2611-32455v1--0c503b3405f7.md)                                              | arxiv  |
 
 <!-- papers-index:end -->
 
