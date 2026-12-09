@@ -9,10 +9,17 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5895 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5902 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-08T00:24:34+00:00 | arxiv:2612.12241v1 | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](papers/arxiv-2612-12241v1--854473d7afbd.md)                                                                       | arxiv  |
+| 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                             | arxiv  |
+| 2026-12-07T14:31:11+00:00 | arxiv:2612.11193v1 | [Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks](papers/arxiv-2612-11193v1--e7db27e98853.md)                                     | arxiv  |
+| 2026-12-07T08:32:57+00:00 | arxiv:2612.10604v1 | [Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs](papers/arxiv-2612-10604v1--e953d7629ed9.md)                                                      | arxiv  |
+| 2026-12-07T08:13:50+00:00 | arxiv:2612.10578v1 | [Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR](papers/arxiv-2612-10578v1--f428e47aa76d.md)                                                | arxiv  |
+| 2026-12-07T07:26:32+00:00 | arxiv:2612.10498v1 | [Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation](papers/arxiv-2612-10498v1--ac4c1b1f7fcb.md)                                  | arxiv  |
+| 2026-12-07T01:08:11+00:00 | arxiv:2612.10157v1 | [Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition](papers/arxiv-2612-10157v1--513dd2c34b65.md)                                                           | arxiv  |
 | 2026-12-04T15:23:16+00:00 | arxiv:2612.07640v1 | [The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption](papers/arxiv-2612-07640v1--be5894681ff5.md)                                 | arxiv  |
 | 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                                | arxiv  |
 | 2026-12-04T11:40:00+00:00 | arxiv:2612.07338v1 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](papers/arxiv-2612-07338v1--69067d146ea5.md)                                          | arxiv  |
@@ -36,13 +43,6 @@ The 30 most recent of 5895 papers. Every paper is listed in [papers.csv](papers.
 | 2026-11-30T16:09:36+00:00 | arxiv:2611.41510v1 | [When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR](papers/arxiv-2611-41510v1--b087f8443147.md)                                                  | arxiv  |
 | 2026-11-30T12:55:21+00:00 | arxiv:2611.41102v1 | [VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost](papers/arxiv-2611-41102v1--26f0549fe89d.md)                                                          | arxiv  |
 | 2026-11-30T02:35:29+00:00 | arxiv:2611.40293v1 | [SteeringFrames: Innocuous Changes that Steer Multimodal Language Models](papers/arxiv-2611-40293v1--b0f1ff01f57e.md)                                                                | arxiv  |
-| 2026-11-29T17:38:35+00:00 | arxiv:2611.39913v1 | [Disentangling Phonological and Morphosyntactic Contributions to ASR Bias in African American English](papers/arxiv-2611-39913v1--31827df78406.md)                                   | arxiv  |
-| 2026-11-29T04:45:05+00:00 | arxiv:2611.39333v1 | [MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging](papers/arxiv-2611-39333v1--7a03c3f62792.md)                                            | arxiv  |
-| 2026-11-27T08:46:02+00:00 | arxiv:2611.37088v1 | [Babelfish: Balancing Quality and Latency in SimulST](papers/arxiv-2611-37088v1--9f4fc83cc4d1.md)                                                                                    | arxiv  |
-| 2026-11-27T05:57:37+00:00 | arxiv:2611.36942v1 | [Are All Models Multimodal? Linear Bridges Connect Frozen Models Within, Not Outside, Their Training Subspaces](papers/arxiv-2611-36942v1--d6300c1ebf03.md)                          | arxiv  |
-| 2026-11-27T05:33:38+00:00 | arxiv:2611.36921v1 | [WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding](papers/arxiv-2611-36921v1--f55b2924e2d2.md)                                         | arxiv  |
-| 2026-11-27T03:33:53+00:00 | arxiv:2611.36848v1 | [Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B](papers/arxiv-2611-36848v1--ba7e69d63b00.md)                                 | arxiv  |
-| 2026-11-26T17:11:12+00:00 | arxiv:2611.36405v1 | [Efficient domain-adaptation of Whisper on resource constrained devices](papers/arxiv-2611-36405v1--732e547ce855.md)                                                                 | arxiv  |
 
 <!-- papers-index:end -->
 
