@@ -11,8 +11,7 @@ adapters:
     page_size: 200
     max_pages: 10
     max_results: 2000
-    # Walk history back to the corpus's earliest publication year, 90 days
-    # per nightly run.
+    # Walk history back to arXiv's start, 365 days per nightly run.
     backfill_start: 1991-08-01
     backfill_days: 365
     filters:
