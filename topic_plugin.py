@@ -2,8 +2,8 @@
 
 A paper is accepted when its title and abstract match no negative keyword, at
 least one ML keyword, and at least one ASR keyword. Matching is
-case-insensitive and word-bounded so short keywords like ``asr`` do not match
-inside unrelated words (e.g. "Basra"). The declarative ``topic`` gates cannot
+case-insensitive, accepts simple plurals ("-s"/"-es"), and is word-bounded so
+short keywords like ``asr`` do not match inside unrelated words (e.g. "Basra"). The declarative ``topic`` gates cannot
 express this: they match substrings and have no "any of A and any of B" rule.
 """
 
@@ -105,8 +105,10 @@ ML_KEYWORDS = [
 
 
 def compile_keywords(keywords: list[str]) -> re.Pattern[str]:
-    """Compile keywords into one case-insensitive, word-bounded pattern."""
-    return re.compile(r"\b(?:" + "|".join(re.escape(kw) for kw in keywords) + r")\b")
+    """Compile keywords into one word-bounded pattern that also matches plurals."""
+    return re.compile(
+        r"\b(?:" + "|".join(re.escape(kw) for kw in keywords) + r")(?:s|es)?\b"
+    )
 
 
 NEGATIVE_PATTERN = compile_keywords(NEGATIVE_KEYWORDS)
