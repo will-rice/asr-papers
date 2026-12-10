@@ -72,3 +72,46 @@ def test_gate_is_case_insensitive(gate, paper: Paper) -> None:
     )
 
     assert gate(candidate).accepted
+
+
+@pytest.mark.parametrize(
+    ("title", "abstract", "expected"),
+    [
+        (
+            "Transformers for Speech Recognition",
+            "We train language models and decoders.",
+            TopicDecision(True, "accepted"),
+        ),
+        (
+            "Speech Recognition for Hearing Aids",
+            "A neural speech recognition system.",
+            TopicDecision(False, "matched excluded term: hearing aids"),
+        ),
+        (
+            "Brain-Computer Interfaces",
+            "A transformer for speech recognition.",
+            TopicDecision(False, "matched excluded term: brain-computer interfaces"),
+        ),
+        (
+            "Neural ASR",
+            "Users with cochlear implants and hearing impairments.",
+            TopicDecision(False, "matched excluded term: cochlear implants"),
+        ),
+        (
+            "Talking Heads from Speech Recognition Features",
+            "A neural end-to-end model.",
+            TopicDecision(False, "matched excluded term: talking heads"),
+        ),
+        (
+            "Comparing Transformers",
+            "RNN transducers and their word error rates.",
+            TopicDecision(True, "accepted"),
+        ),
+    ],
+)
+def test_gate_matches_plural_keywords(
+    gate, paper: Paper, title: str, abstract: str, expected: TopicDecision
+) -> None:
+    assert gate(paper.model_copy(update={"title": title, "abstract": abstract})) == (
+        expected
+    )
