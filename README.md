@@ -9,10 +9,18 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5902 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5910 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-09T01:21:32+00:00 | arxiv:2612.14149v1 | [$\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis](papers/arxiv-2612-14149v1--9d9b3f24514c.md)                                                                       | arxiv  |
+| 2026-12-08T19:01:54+00:00 | arxiv:2612.13859v1 | [A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels](papers/arxiv-2612-13859v1--a7fd85c3a0f0.md)                                              | arxiv  |
+| 2026-12-08T19:00:58+00:00 | arxiv:2612.13852v1 | [VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings](papers/arxiv-2612-13852v1--d3f3e9173692.md)               | arxiv  |
+| 2026-12-08T11:04:25+00:00 | arxiv:2612.12935v1 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](papers/arxiv-2612-12935v1--8ef8a66eaf20.md)                                                                    | arxiv  |
+| 2026-12-08T08:47:53+00:00 | arxiv:2612.12748v1 | [Beyond Intelligibility: Minute-Long Lip-to-Speech](papers/arxiv-2612-12748v1--3af8b4a421a2.md)                                                                                      | arxiv  |
+| 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                                | arxiv  |
+| 2026-12-08T07:36:08+00:00 | arxiv:2612.12639v1 | [Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses](papers/arxiv-2612-12639v1--bb6dee3d52ed.md)                                                 | arxiv  |
+| 2026-12-08T03:51:56+00:00 | arxiv:2612.12426v1 | [Does Bias Jump at the Modality Boundary in LLM-based ASR?](papers/arxiv-2612-12426v1--67470ea6173c.md)                                                                              | arxiv  |
 | 2026-12-08T00:24:34+00:00 | arxiv:2612.12241v1 | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](papers/arxiv-2612-12241v1--854473d7afbd.md)                                                                       | arxiv  |
 | 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                             | arxiv  |
 | 2026-12-07T14:31:11+00:00 | arxiv:2612.11193v1 | [Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks](papers/arxiv-2612-11193v1--e7db27e98853.md)                                     | arxiv  |
@@ -35,14 +43,6 @@ The 30 most recent of 5902 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-01T15:26:45+00:00 | arxiv:2612.02025v1 | [SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](papers/arxiv-2612-02025v1--86c89cb346da.md)                                              | arxiv  |
 | 2026-12-01T14:23:23+00:00 | arxiv:2612.01891v1 | [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](papers/arxiv-2612-01891v1--57ece7611dba.md)                                                   | arxiv  |
 | 2026-12-01T13:04:10+00:00 | arxiv:2612.01745v1 | [Gvoice-Turn: Unified Streaming ASR and Word-Level Turn Detection with Interleaved Audio-Text LLMs](papers/arxiv-2612-01745v1--56b0428712da.md)                                      | arxiv  |
-| 2026-12-01T11:27:28+00:00 | arxiv:2612.01575v1 | [Xing-Audio4.0-ASR Technical Report](papers/arxiv-2612-01575v1--7782b25ddd35.md)                                                                                                     | arxiv  |
-| 2026-12-01T03:20:56+00:00 | arxiv:2612.00837v1 | [Collapse of Learned Per-Bin Microphone Array Weighting in Multi-Channel Speech Recognition](papers/arxiv-2612-00837v1--ac5d3b47ff23.md)                                             | arxiv  |
-| 2026-12-01T01:27:07+00:00 | arxiv:2612.00675v1 | [Convolutional Dynamic Rotary Positional Encoding](papers/arxiv-2612-00675v1--fe8cd30bca08.md)                                                                                       | arxiv  |
-| 2026-11-30T23:07:05+00:00 | arxiv:2612.00514v1 | [LFM3 Technical Report](papers/arxiv-2612-00514v1--889eb440d7ce.md)                                                                                                                  | arxiv  |
-| 2026-11-30T22:11:25+00:00 | arxiv:2612.00445v1 | [One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form](papers/arxiv-2612-00445v1--5e0400283b7d.md)                                                   | arxiv  |
-| 2026-11-30T16:09:36+00:00 | arxiv:2611.41510v1 | [When Does Fine-Tuning Hurt? Cross-Domain Generalization in Low-Resource Cantonese ASR](papers/arxiv-2611-41510v1--b087f8443147.md)                                                  | arxiv  |
-| 2026-11-30T12:55:21+00:00 | arxiv:2611.41102v1 | [VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost](papers/arxiv-2611-41102v1--26f0549fe89d.md)                                                          | arxiv  |
-| 2026-11-30T02:35:29+00:00 | arxiv:2611.40293v1 | [SteeringFrames: Innocuous Changes that Steer Multimodal Language Models](papers/arxiv-2611-40293v1--b0f1ff01f57e.md)                                                                | arxiv  |
 
 <!-- papers-index:end -->
 
