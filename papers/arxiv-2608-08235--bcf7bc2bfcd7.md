@@ -628,6 +628,8 @@ highlighted. ^(†) marks a mean computed over fewer than the full set of
 datasets for that language; such cells are excluded from the row
 comparison. All four systems report a result for every language shown.
 
+![](arxiv-2608-08235--bcf7bc2bfcd7.figures/figure-3.svg)
+
 Figure 3: Average WER for all 49 Indic languages evaluated, ordered by
 the mean across the four systems. Each value is the mean over the
 datasets covering that language, so the languages drawn from Table 3

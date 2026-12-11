@@ -202,6 +202,8 @@ regulation strategy. This design aims to quantitatively isolate the
 contribution of semantic priors and dynamically balance semantic
 consistency with perceptual quality.
 
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-1.svg)
+
 Fig. 1: Framework of our proposed SPG-Codec. A frozen Semantic
 Constraint Module (HuBERT/Whisper) guides the backbone, while the
 $`\alpha`$-Adjust module dynamically modulates semantic weight based on
@@ -364,6 +366,8 @@ We first validate the core hypothesis of “Semantic Retirement.” Fig. 2
 illustrates the relative performance improvement of introducing semantic
 priors over the baseline across different bitrates.
 
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-2.svg)
+
 Fig. 2: The “Semantic Retirement” Phenomenon. Relative improvement (%)
 over the no-prior baseline of semantic priors (HuBERT/Whisper). Gains
 are substantial at 1.5 kbps but diminish above 6.0 kbps.
@@ -385,6 +389,8 @@ reconstruction objective.
 
 Different priors exhibit distinct characteristics. Fig. 3 presents a
 comprehensive comparison at 3.0 kbps.
+
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-3.svg)
 
 Fig. 3: Trade-off Analysis at 3.0 kbps. Absolute scores on multiple
 metrics. HuBERT excels in acoustic fidelity (PESQ), while Whisper
@@ -410,6 +416,8 @@ A critical advantage of semantic priors is their robustness in adverse
 environments. We evaluated the models under varying Signal-to-Noise
 Ratios (SNR) ranging from Clean to 0 dB.
 
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-4.svg)
+
 Fig. 4: Noise Robustness. Semantic priors (especially Whisper) suppress
 WER increase under noisy conditions (shaded area).
 
@@ -418,6 +426,8 @@ catastrophically as noise increases. At SNR 5dB, the WER increases by
 nearly 50% relative to the clean condition. In contrast, the Whisper
 prior acts as a linguistic denoiser, maintaining significantly lower WER
 growth (“Robustness Gain”).
+
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-5.svg)
 
 Fig. 5: Hallucination Rate Analysis. Absolute hallucination rates under
 a separate detection protocol. Whisper effectively suppresses phonetic
@@ -461,6 +471,8 @@ features. At 1.5 kbps, while the normal Whisper prior achieves a high
 cosine similarity of 0.968 with the target, the shuffled prior drops to
 0.374, resulting in a performance gap of $`>0.59`$. This confirms that
 preserving the correct temporal semantic sequence is crucial.
+
+![](arxiv-2604-26296--eeefe7f2b3be.figures/figure-6.svg)
 
 Fig. 6: Impact of Regulation Weight $`\alpha`$. A “Sweet Spot” is
 observed around $`\alpha=0.05-0.1`$. Excessive weight ($`\alpha=0.2`$)

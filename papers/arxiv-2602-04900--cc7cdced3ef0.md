@@ -515,8 +515,12 @@ test setup on any environment can be found on our GitHub repo \[45\].
 
 ### 3.3 Test Cases & Workload
 
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-3.svg)
+
 (a) Transcription with Whisper with two local queues and one cluster
 queue.
+
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-4.svg)
 
 (b) Transcription with Whisper with two local queues and two cluster
 queues and GPU borrowing.
@@ -617,6 +621,8 @@ number of synchronous streams in parallel), allowing us to capture
 critical LLM inference performance metrics such as time-to-first-token
 (TTFT) and inter-token latency (ITL), and ensuring benchmark
 reproducibility.
+
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-5.svg)
 
 Figure 4: Overview of the llm-d setup.
 
@@ -921,6 +927,8 @@ routing overhead added by the gateway and endpoint picker components.
 This overhead is clearly offset by the latency improvements observed in
 the results that follow with real-world LLM use cases.
 
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-6.svg)
+
 Figure 5: Comparison of the overhead introduced by different scenarios.
 Error bars indicate 95% confidence interval.
 
@@ -950,8 +958,12 @@ with a 95% confidence spread of 100 ms compared to about 6 ms for
 Precise Scheduling. Additionally, the 99th percentile of TTFT for Random
 Scheduling is up to 20 times slower than Precise Scheduling.
 
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-7.svg)
+
 Figure 6: Comparison of the Time to First Token (TTFT). Error bars
 indicate 95% confidence interval. Y-axis is depicted in log-scale.
+
+![](arxiv-2602-04900--cc7cdced3ef0.figures/figure-8.svg)
 
 Figure 7: Comparison of the per request end-to-end request latency.
 Error bars indicate 95% confidence interval.
