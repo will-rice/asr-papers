@@ -277,6 +277,8 @@ information relevant to a punctuation mark, such as pauses and pitch
 rises. At the same time, this duration is not so long as to include much
 unnecessary information, such as extensions into adjacent words.
 
+![](arxiv-2302-13376--cffeadc5cf3a.figures/figure-2.svg)
+
 Fig. 2: An example of preparing a data sample. We take 301
 frames/columns, centered at the punctuation mark, from the matrix of
 concatenated text and audio embeddings.
