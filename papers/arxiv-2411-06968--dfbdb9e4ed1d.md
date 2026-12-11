@@ -307,6 +307,8 @@ mask to allow non-causal attention within the prefix. SSMs are
 inherently unidirectional, and thus we introduce the speech token
 reversal.
 
+![](arxiv-2411-06968--dfbdb9e4ed1d.figures/figure-3.svg)
+
 Figure 3: Illustration of the speech token reversal that rearranges the
 features of speech tokens in reverse order. Features of speech and text
 tokens are colored by blue and red, respectively.
@@ -415,6 +417,8 @@ successfully enriches the contextual information in the hidden states to
 improve subsequent text generation. The combination of Mamba-2 and
 speech prefixing performed best, which confirms the effectiveness of the
 integration of Mamba-2 and speech prefixing, i.e., MADEON-2SP.
+
+![](arxiv-2411-06968--dfbdb9e4ed1d.figures/figure-4.svg)
 
 Figure 4: Illustration of normalized WERs of MADEON and MADEON-2 with
 and without speech prefixing across different word positions on

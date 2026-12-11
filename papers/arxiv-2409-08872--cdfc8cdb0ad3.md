@@ -105,6 +105,8 @@ significant data constraints.
 
 ## 2 Data Description
 
+![](arxiv-2409-08872--cdfc8cdb0ad3.figures/figure-1.svg)
+
 Figure 1: Diagram for picking the top-$`k`$ hours data.
 
 Taiwan is home to $`16`$ indigenous ethnic groups, encompassing $`42`$
@@ -331,7 +333,11 @@ SpecAugment was applied to SSL features \[29\].
 
 ### 5.1 ASR Results on Amis and Seediq
 
+![](arxiv-2409-08872--cdfc8cdb0ad3.figures/figure-2.svg)
+
 (a)
+
+![](arxiv-2409-08872--cdfc8cdb0ad3.figures/figure-3.svg)
 
 (b)
 
