@@ -118,6 +118,8 @@ the KWS module. In Section 3, we introduce the experimental setup, the
 semi-supervised learning and the experimental results on the VKW
 challenge.
 
+![](arxiv-2112-01757--eeeed1a93cae.figures/figure-1.svg)
+
 Figure 1: The pipeline of BBS-KWS system.
 
 ## 2 BBS-KWS Model
@@ -216,6 +218,8 @@ The CTC classifier considers syllables as modeling units, and the
 decoder deal with characters units. Therefore, the entire loss function
 is a linear combination between the syllable-based CTC loss and the
 character-based CE loss. The specific structure is shown in Figure 2.
+
+![](arxiv-2112-01757--eeeed1a93cae.figures/figure-2.svg)
 
 Figure 2: Hybrid syllable-character model.
 
