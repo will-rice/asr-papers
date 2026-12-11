@@ -3,6 +3,60 @@ backfill:
     continuation: null
     covered_from: '1991-08-01T00:00:00Z'
 continuations: {}
-failures: {}
+failures:
+  semantic_scholar:01fe00553bade2f9e3111f5ed64efb709d4f8a84:
+  - error: 'conversion has no body text: semantic_scholar:01fe00553bade2f9e3111f5ed64efb709d4f8a84'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:0ce0c19c712705451709eafb0eaeca37196ec6aa:
+  - error: 'conversion has no body text: semantic_scholar:0ce0c19c712705451709eafb0eaeca37196ec6aa'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:0ff92a606b18eeade9b662c6a97ae8264a25e0d7:
+  - error: 'conversion has no body text: semantic_scholar:0ff92a606b18eeade9b662c6a97ae8264a25e0d7'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:17bd0246ec53ba3c9202fd928465f6083fcc44da:
+  - error: 'conversion has no body text: semantic_scholar:17bd0246ec53ba3c9202fd928465f6083fcc44da'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:30acaa4525bdc2c23744379fed3bbac7170d9cef:
+  - error: 'conversion has no body text: semantic_scholar:30acaa4525bdc2c23744379fed3bbac7170d9cef'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:41a78e2885b5dc8c719495a33985b5f4880f5b48:
+  - error: 'conversion has no body text: semantic_scholar:41a78e2885b5dc8c719495a33985b5f4880f5b48'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:4fad9d7ddb684439bd7241954c307abf1cf3d5de:
+  - error: 'conversion has no body text: semantic_scholar:4fad9d7ddb684439bd7241954c307abf1cf3d5de'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:50b67709507cbaef315ce6c6085aa62c386d1f28:
+  - error: 'conversion has no body text: semantic_scholar:50b67709507cbaef315ce6c6085aa62c386d1f28'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:5923b916604384779ca2d3a843f16f237342569d:
+  - error: 'conversion has no body text: semantic_scholar:5923b916604384779ca2d3a843f16f237342569d'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:6cc68e8adf34b580f3f37d1bd267ee701974edde:
+  - error: 'conversion has no body text: semantic_scholar:6cc68e8adf34b580f3f37d1bd267ee701974edde'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:70d9fd8dd0841614dca8e7cd3f396cbf0eabc945:
+  - error: 'conversion has no body text: semantic_scholar:70d9fd8dd0841614dca8e7cd3f396cbf0eabc945'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:72e21e3061195a2d96d40494502130661619fd49:
+  - error: 'conversion has no body text: semantic_scholar:72e21e3061195a2d96d40494502130661619fd49'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:7ad2bcba24044c6e51ccf44a71c0f76c561ffbb4:
+  - error: 'conversion has no body text: semantic_scholar:7ad2bcba24044c6e51ccf44a71c0f76c561ffbb4'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:8121134ac69484563d1ba3de50f5818bced34129:
+  - error: 'conversion has no body text: semantic_scholar:8121134ac69484563d1ba3de50f5818bced34129'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:a9117ce7c1bb2c3b6153ae28621ae7505fcce8a1:
+  - error: 'conversion has no body text: semantic_scholar:a9117ce7c1bb2c3b6153ae28621ae7505fcce8a1'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:c58857744b705193c2c77dd130bdf372a53c4f32:
+  - error: 'conversion has no body text: semantic_scholar:c58857744b705193c2c77dd130bdf372a53c4f32'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:d00656a769ca9a6850e4f2917867866e95aaab9c:
+  - error: 'conversion has no body text: semantic_scholar:d00656a769ca9a6850e4f2917867866e95aaab9c'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
+  semantic_scholar:d66110a315f5f216b42d99cfafec31e8e30a03ea:
+  - error: 'conversion has no body text: semantic_scholar:d66110a315f5f216b42d99cfafec31e8e30a03ea'
+    occurred_at: '2026-12-11T02:35:19.319321Z'
 fetched_through:
   arxiv: '2026-12-11T02:31:01.540513Z'
