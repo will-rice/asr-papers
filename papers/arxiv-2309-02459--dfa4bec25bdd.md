@@ -258,6 +258,8 @@ decoder can perform ASR tasks when conditioned on audio features \[22,
 23\]. Therefore, in our novel modality-matched schemes, we can implement
 the text-only training process more simply and effectively.
 
+![](arxiv-2309-02459--dfa4bec25bdd.figures/figure-2.svg)
+
 Figure 2: Overview of text-only training process.
 
 ### 2.3 Loss Function
@@ -409,7 +411,7 @@ the training epoch reaches nearly 40, the text-only performance will be
 achieved. This shows that the text-only method can achieve domain
 adaptation quickly.
 
-![](arxiv-2309-02459--dfa4bec25bdd.figures/figure-2.webp)
+![](arxiv-2309-02459--dfa4bec25bdd.figures/figure-3.webp)
 
 Figure 3: Text-only performance changes with epoch.
 
