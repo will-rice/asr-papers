@@ -354,7 +354,11 @@ the transcription accuracy. Figure 3(b) depicts the segmentation
 performance using different collar values on the clean, synthetic
 dataset mentioned in Section 4.1 with manually annotated timestamps.
 
+![](arxiv-2408-16589--9eaf7eeb3fda.figures/figure-3.svg)
+
 (a) Matching AMI subset
+
+![](arxiv-2408-16589--9eaf7eeb3fda.figures/figure-4.svg)
 
 (b) Synthetic dataset
 
@@ -398,7 +402,11 @@ partial words. Figure 4(b) shows the localization performance on
 disfluent speech samples of the AMI disfluency subset described in
 Section 4.1.
 
+![](arxiv-2408-16589--9eaf7eeb3fda.figures/figure-5.svg)
+
 (a) PodcastFillers Dataset
+
+![](arxiv-2408-16589--9eaf7eeb3fda.figures/figure-6.svg)
 
 (b) AMI disfluent subset
 
