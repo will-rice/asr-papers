@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="360.57" height="67.59" overflow="visible"><g transform="translate(0,67.59) scale(1,-1)"><g transform="translate(-11.54,305.35)"><circle fill="none" r="24.91" stroke="#000000" stroke-width="0.8" x="0" y="0"></circle></g><g transform="translate(323.87,-279.04)"><circle fill="none" r="25.65" stroke="#000000" stroke-width="0.8" x="0" y="0"></circle></g><g transform="translate(199.34,-279.04)"><circle fill="none" r="21.83" stroke="#000000" stroke-width="0.8" x="0" y="0"></circle></g><g transform="translate(12.54,-279.04)"><line x1="0" y1="0" x2="31.13" y2="0" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(105.94,-279.04)"><line x1="0" y1="0" x2="64.76" y2="0" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(227.31,-279.04)"><line x1="0" y1="0" x2="65.42" y2="0" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(355,-279.04)"><line x1="0" y1="0" x2="31.13" y2="0" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(74.8,-247.9)"><g transform="translate(0,11.16) scale(1,-1)"><foreignobject width="35.07" height="9.17" overflow="visible"><math mode="inline" tex="W_{i-1}" text="W _ (i - 1)" xml:id="Ch5.F1.pic1.m1">
+                <xmath xml:id="Ch5.F1.pic1.m1.1">
+                  <xmapp xml:id="Ch5.F1.pic1.m1.1.1">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmtok font="italic" role="UNKNOWN">W</xmtok>
+                    <xmapp xml:id="Ch5.F1.pic1.m1.1.1.3">
+                      <xmtok fontsize="70%" meaning="minus" role="ADDOP">-</xmtok>
+                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                      <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(323.87,-247.9)"><g transform="translate(0,11.16) scale(1,-1)"><foreignobject width="26.17" height="9.17" overflow="visible"><math mode="inline" tex="W_{i}" text="W _ i" xml:id="Ch5.F1.pic1.m2">
+                <xmath xml:id="Ch5.F1.pic1.m2.1">
+                  <xmapp xml:id="Ch5.F1.pic1.m2.1.1">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmtok font="italic" role="UNKNOWN">W</xmtok>
+                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                  </xmapp>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(199.34,-247.9)"><g transform="scale(1,-1)"><text xml:id="Ch5.F1.pic1.1">null</text></g></g><g transform="translate(74.8,-284.02)"><g transform="translate(0,11.16) scale(1,-1)"><foreignobject width="31.08" height="9.17" overflow="visible"><math mode="inline" tex="P_{i-1}" text="P _ (i - 1)" xml:id="Ch5.F1.pic1.m3">
+                <xmath xml:id="Ch5.F1.pic1.m3.1">
+                  <xmapp xml:id="Ch5.F1.pic1.m3.1.1">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmtok font="italic" role="UNKNOWN">P</xmtok>
+                    <xmapp xml:id="Ch5.F1.pic1.m3.1.1.3">
+                      <xmtok fontsize="70%" meaning="minus" role="ADDOP">-</xmtok>
+                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                      <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                    </xmapp>
+                  </xmapp>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(199.34,-284.02)"><g transform="translate(0,11.16) scale(1,-1)"><foreignobject width="22.32" height="9.17" overflow="visible"><math mode="inline" tex="U_{i}" text="U _ i" xml:id="Ch5.F1.pic1.m4">
+                <xmath xml:id="Ch5.F1.pic1.m4.1">
+                  <xmapp xml:id="Ch5.F1.pic1.m4.1.1">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmtok font="italic" role="UNKNOWN">U</xmtok>
+                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                  </xmapp>
+                </xmath>
+              </math></foreignobject></g></g><g transform="translate(323.87,-284.02)"><g transform="translate(0,11.16) scale(1,-1)"><foreignobject width="22.18" height="9.17" overflow="visible"><math mode="inline" tex="P_{i}" text="P _ i" xml:id="Ch5.F1.pic1.m5">
+                <xmath xml:id="Ch5.F1.pic1.m5.1">
+                  <xmapp xml:id="Ch5.F1.pic1.m5.1.1">
+                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                    <xmtok font="italic" role="UNKNOWN">P</xmtok>
+                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                  </xmapp>
+                </xmath>
+              </math></foreignobject></g></g></g></svg>

@@ -1,0 +1,637 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="552.01" height="772.81" overflow="visible"><g transform="translate(0,772.81) scale(1,-1)"><g transform="translate(299.01,718.76)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m2.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m2.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.3.2.1">3.04</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.4.2.1">8.33</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.5.2.1">43.22</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.1.6.2.1">47.25</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="181.59" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i})" text="Pr@(conditional@(W _ i, P _ i))" xml:id="Ch4.F7.pic1.m1">
+                          <xmath xml:id="Ch4.F7.pic1.m1.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m1.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m1.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m1.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m1.1" xml:id="Ch4.F7.pic1.m1.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m1.2" xml:id="Ch4.F7.pic1.m1.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m1.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m1.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m1.2">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="181.59" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * P _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m2">
+                          <xmath xml:id="Ch4.F7.pic1.m2.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m2.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m2.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m2.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m2.1" xml:id="Ch4.F7.pic1.m2.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m2.2" xml:id="Ch4.F7.pic1.m2.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m2.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m2.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m2.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m2.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m2.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m2.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m2.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m2.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m2.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m2.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m2.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(97.75,517.51)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m3.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m3.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m4.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m4.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.3.2.1">3.00</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.4.2.1">7.92</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.5.2.1">32.92</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.2.6.2.1">36.01</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.40" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i}\,P_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}})" text="Pr@(conditional@(W _ i, P _ i * P _ (i * [-] * 1) * P _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m3">
+                          <xmath xml:id="Ch4.F7.pic1.m3.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m3.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m3.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m3.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m3.1" xml:id="Ch4.F7.pic1.m3.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m3.2" xml:id="Ch4.F7.pic1.m3.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m3.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m3.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m3.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp rpadding="1.7pt" xml:id="Ch4.F7.pic1.m3.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m3.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m3.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m3.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m3.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m3.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m3.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m3.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m3.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.40" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * P _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m4">
+                          <xmath xml:id="Ch4.F7.pic1.m4.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m4.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m4.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m4.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m4.1" xml:id="Ch4.F7.pic1.m4.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m4.2" xml:id="Ch4.F7.pic1.m4.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m4.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m4.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m4.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m4.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m4.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m4.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m4.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m4.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m4.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m4.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m4.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(97.75,287.51)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.5.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.6.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m6.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m6.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.3.2.1">3.04</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.4.2.1">8.04</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.5.2.1">30.02</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.3.6.2.1">32.90</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="217.72" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i}\,P_{{i{\mbox{-}}1}}W_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}}W_{{i{\mbox{-}}2}})" text="Pr@(conditional@(W _ i, P _ i * P _ (i * [-] * 1) * W _ (i * [-] * 1) * P _ (i * [-] * 2) * W _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m5">
+                          <xmath xml:id="Ch4.F7.pic1.m5.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m5.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m5.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m5.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m5.1" xml:id="Ch4.F7.pic1.m5.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m5.2" xml:id="Ch4.F7.pic1.m5.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m5.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m5.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m5.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp rpadding="1.7pt" xml:id="Ch4.F7.pic1.m5.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m5.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m5.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m5.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m5.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m5.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m5.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m5.2.5">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m5.2.5.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m5.2.5.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.5.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m5.2.6">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m5.2.6.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m5.2.6.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m5.2.6.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="217.72" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * P _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m6">
+                          <xmath xml:id="Ch4.F7.pic1.m6.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m6.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m6.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m6.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m6.1" xml:id="Ch4.F7.pic1.m6.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m6.2" xml:id="Ch4.F7.pic1.m6.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m6.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m6.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m6.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m6.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m6.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m6.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m6.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m6.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m6.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m6.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m6.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(488.76,517.51)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.5.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.3.2.1">3.10</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.4.2.1">7.92</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.5.2.1">34.53</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.4.6.2.1">37.84</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.27" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i})" text="Pr@(conditional@(W _ i, P _ i))" xml:id="Ch4.F7.pic1.m7">
+                          <xmath xml:id="Ch4.F7.pic1.m7.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m7.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m7.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m7.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m7.1" xml:id="Ch4.F7.pic1.m7.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m7.2" xml:id="Ch4.F7.pic1.m7.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m7.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m7.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m7.2">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.27" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}W_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}}W_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * W _ (i * [-] * 1) * P _ (i * [-] * 2) * W _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m8">
+                          <xmath xml:id="Ch4.F7.pic1.m8.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m8.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m8.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m8.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m8.1" xml:id="Ch4.F7.pic1.m8.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m8.2" xml:id="Ch4.F7.pic1.m8.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m8.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m8.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m8.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m8.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m8.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m8.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m8.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m8.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m8.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m8.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m8.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m8.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m8.2.5">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m8.2.5.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m8.2.5.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m8.2.5.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(488.76,287.51)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m9.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m9.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.5.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.3.2.1">3.00</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.4.2.1">7.82</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.5.2.1">26.34</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.5.6.2.1">28.84</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.27" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i}\,P_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}})" text="Pr@(conditional@(W _ i, P _ i * P _ (i * [-] * 1) * P _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m9">
+                          <xmath xml:id="Ch4.F7.pic1.m9.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m9.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m9.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m9.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m9.1" xml:id="Ch4.F7.pic1.m9.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m9.2" xml:id="Ch4.F7.pic1.m9.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m9.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m9.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m9.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp rpadding="1.7pt" xml:id="Ch4.F7.pic1.m9.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m9.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m9.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m9.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m9.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m9.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m9.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m9.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m9.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="195.27" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}W_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}}W_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * W _ (i * [-] * 1) * P _ (i * [-] * 2) * W _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m10">
+                          <xmath xml:id="Ch4.F7.pic1.m10.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m10.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m10.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m10.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m10.1" xml:id="Ch4.F7.pic1.m10.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m10.2" xml:id="Ch4.F7.pic1.m10.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m10.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m10.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m10.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m10.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m10.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m10.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m10.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m10.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m10.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m10.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m10.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m10.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m10.2.5">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m10.2.5.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m10.2.5.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m10.2.5.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(299.01,86.25)"><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.5.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.6.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.2.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.3.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.4.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.5.3.3.1">-</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.3.1.1">POS Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.3.2.1">2.93</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.4.1.1">DM Error Rate</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.4.2.1">7.61</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.5.1.1">Word Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.5.2.1">24.04</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.6.1.1">Branching Perplexity</text></g><g transform="scale(1,-1)"><text fontsize="90%" xml:id="Ch4.F7.pic1.6.6.2.1">26.35</text></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="217.72" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(W_{i}|P_{i}\,P_{{i{\mbox{-}}1}}W_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}}W_{{i{\mbox{-}}2}})" text="Pr@(conditional@(W _ i, P _ i * P _ (i * [-] * 1) * W _ (i * [-] * 1) * P _ (i * [-] * 2) * W _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m11">
+                          <xmath xml:id="Ch4.F7.pic1.m11.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m11.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m11.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m11.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m11.1" xml:id="Ch4.F7.pic1.m11.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m11.2" xml:id="Ch4.F7.pic1.m11.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m11.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m11.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m11.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp rpadding="1.7pt" xml:id="Ch4.F7.pic1.m11.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m11.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m11.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m11.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m11.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m11.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m11.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m11.2.5">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m11.2.5.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m11.2.5.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.5.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m11.2.6">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m11.2.6.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m11.2.6.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m11.2.6.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g><g transform="translate(0,97.37) scale(1,-1)"><foreignobject width="217.72" height="51.67" overflow="visible"><math mode="inline" tex="\Pr(P_{i}|P_{{i{\mbox{-}}1}}W_{{i{\mbox{-}}1}}P_{{i{\mbox{-}}2}}W_{{i{\mbox{-}}2}})" text="Pr@(conditional@(P _ i, P _ (i * [-] * 1) * W _ (i * [-] * 1) * P _ (i * [-] * 2) * W _ (i * [-] * 2)))" xml:id="Ch4.F7.pic1.m12">
+                          <xmath xml:id="Ch4.F7.pic1.m12.3">
+                            <xmapp xml:id="Ch4.F7.pic1.m12.3.1">
+                              <xmtok fontsize="90%" role="OPFUNCTION" scriptpos="post">Pr</xmtok>
+                              <xmdual xml:id="Ch4.F7.pic1.m12.3.1.2">
+                                <xmapp xml:id="Ch4.F7.pic1.m12.3.1.2.1">
+                                  <xmtok meaning="conditional"></xmtok>
+                                  <xmref idref="Ch4.F7.pic1.m12.1" xml:id="Ch4.F7.pic1.m12.3.1.2.1.2"></xmref>
+                                  <xmref idref="Ch4.F7.pic1.m12.2" xml:id="Ch4.F7.pic1.m12.3.1.2.1.3"></xmref>
+                                </xmapp>
+                                <xmwrap xml:id="Ch4.F7.pic1.m12.3.1.2.2">
+                                  <xmtok fontsize="90%" role="OPEN" stretchy="false">(</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m12.1">
+                                    <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                    <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                    <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="MIDDLE" stretchy="false">|</xmtok>
+                                  <xmapp xml:id="Ch4.F7.pic1.m12.2">
+                                    <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                    <xmapp xml:id="Ch4.F7.pic1.m12.2.2">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m12.2.2.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m12.2.2.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.2.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m12.2.3">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m12.2.3.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m12.2.3.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.3.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="1" role="NUMBER">1</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m12.2.4">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">P</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m12.2.4.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m12.2.4.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.4.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                    <xmapp xml:id="Ch4.F7.pic1.m12.2.5">
+                                      <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                      <xmtok font="italic" fontsize="90%" role="UNKNOWN">W</xmtok>
+                                      <xmapp xml:id="Ch4.F7.pic1.m12.2.5.3">
+                                        <xmtok meaning="times" role="MULOP">⁢</xmtok>
+                                        <xmtok font="italic" fontsize="63%" role="UNKNOWN">i</xmtok>
+                                        <xmtext xml:id="Ch4.F7.pic1.m12.2.5.3.3"><text fontsize="63%" xml:id="Ch4.F7.pic1.m12.2.5.3.3.1">-</text></xmtext>
+                                        <xmtok fontsize="63%" meaning="2" role="NUMBER">2</xmtok>
+                                      </xmapp>
+                                    </xmapp>
+                                  </xmapp>
+                                  <xmtok fontsize="90%" role="CLOSE" stretchy="false">)</xmtok>
+                                </xmwrap>
+                              </xmdual>
+                            </xmapp>
+                          </xmath>
+                        </math></foreignobject></g></g><g transform="translate(241.5,638.26)"><line x1="0" y1="0" x2="-126.5" y2="-42.17" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(356.51,638.26)"><line x1="0" y1="0" x2="126.5" y2="-42.17" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(86.25,431.26)"><line x1="0" y1="0" x2="0" y2="-57.5" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(189.75,431.26)"><line x1="0" y1="0" x2="230" y2="-57.5" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(488.76,431.26)"><line x1="0" y1="0" x2="0" y2="-57.5" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(86.25,207)"><line x1="0" y1="0" x2="126.5" y2="-42.17" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g><g transform="translate(488.76,207)"><line x1="0" y1="0" x2="-126.5" y2="-42.17" stroke="#000000" stroke-width="0.8" terminators="-&gt;"></line></g></g></svg>

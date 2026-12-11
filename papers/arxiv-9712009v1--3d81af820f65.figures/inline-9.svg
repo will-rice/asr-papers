@@ -1,0 +1,562 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="0.00" height="0.00" overflow="visible"><g transform="translate(0,0.00) scale(1,-1)"><g transform="translate(-26.15,-235.37)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.1">leaf</text></g></g><g transform="translate(430.88,978.83)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m1">
+                    <xmath xml:id="Ch5.F4.pic2.m1.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,951.43)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m2">
+                    <xmath xml:id="Ch5.F4.pic2.m2.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,965.13)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.2">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m3.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m3.1.1.3.3.1">AC</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="104.14" height="10.76" overflow="visible"><math mode="inline" tex="{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\mbox{({\bf AC})}" text="(tW _ [i-1]) ^ 1 = 1 * [(AC)]" xml:id="Ch5.F4.pic2.m3">
+                      <xmath xml:id="Ch5.F4.pic2.m3.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m3.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m3.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m3.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tW</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m3.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m3.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m3.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(430.88,924.03)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m4">
+                    <xmath xml:id="Ch5.F4.pic2.m4.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,896.64)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m5">
+                    <xmath xml:id="Ch5.F4.pic2.m5.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,910.34)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.3">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m6.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m6.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m6.1.1.6.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{5}\!\!=\!\!0\wedge{tP}_{\mbox{$i$-1}}^{6}\!\!=\!\!0\wedge{tP}_{\mbox{$i$-1}}^{7}\!\!=\!\!1" text="(tP _ [i-1]) ^ 5 = 0 and (tP _ [i-1]) ^ 6 = 0 and (tP _ [i-1]) ^ 7 = 1" xml:id="Ch5.F4.pic2.m6">
+                      <xmath xml:id="Ch5.F4.pic2.m6.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m6.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m6.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m6.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m6.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m6.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m6.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m6.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m6.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m6.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m6.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(268.99,937.73)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.4">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m7.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1" text="(tP _ [i-1]) ^ 4 = 1" xml:id="Ch5.F4.pic2.m7">
+                      <xmath xml:id="Ch5.F4.pic2.m7.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m7.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m7.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m7.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m7.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m7.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m7.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(188.04,972.6)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.5">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m8.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{3}\!\!=\!\!1" text="(tP _ [i-1]) ^ 3 = 1" xml:id="Ch5.F4.pic2.m8">
+                      <xmath xml:id="Ch5.F4.pic2.m8.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m8.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m8.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m8.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m8.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m8.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m8.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(430.88,869.24)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m9">
+                    <xmath xml:id="Ch5.F4.pic2.m9.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,841.84)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m10">
+                    <xmath xml:id="Ch5.F4.pic2.m10.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,855.54)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.6">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m11.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m11.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m11.1.1.6.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m11.1.1.8.3.1">DT</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="204.96" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{5}\!\!=\!\!1\vee{tP}_{\mbox{$i$-1}}^{6}\!\!=\!\!1\vee{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\mbox{({\bf DT})}" text="(tP _ [i-1]) ^ 5 = 1 or (tP _ [i-1]) ^ 6 = 1 or (tW _ [i-1]) ^ 1 = 1 * [(DT)]" xml:id="Ch5.F4.pic2.m11">
+                      <xmath xml:id="Ch5.F4.pic2.m11.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m11.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m11.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m11.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m11.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m11.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m11.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="204.96" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m11.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m11.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="204.96" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m11.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m11.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,814.45)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m12">
+                    <xmath xml:id="Ch5.F4.pic2.m12.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,787.05)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m13">
+                    <xmath xml:id="Ch5.F4.pic2.m13.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,800.75)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.7">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m14.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1" text="(tP _ [i-1]) ^ 1 = 1" xml:id="Ch5.F4.pic2.m14">
+                      <xmath xml:id="Ch5.F4.pic2.m14.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m14.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m14.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m14.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m14.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m14.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m14.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(268.99,828.14)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.8">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m15.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m15.1.1.4.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1" text="(tP _ [i-1]) ^ 1 = 1 and (tP _ [i-1]) ^ 4 = 1" xml:id="Ch5.F4.pic2.m15">
+                      <xmath xml:id="Ch5.F4.pic2.m15.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m15.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m15.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m15.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m15.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m15.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m15.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m15.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m15.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,759.65)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m16">
+                    <xmath xml:id="Ch5.F4.pic2.m16.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,732.25)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m17">
+                    <xmath xml:id="Ch5.F4.pic2.m17.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,745.95)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.9">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m18.1.1.2.2.3.1">-2</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-2}}^{1}\!\!=\!\!1" text="(tP _ [i-2]) ^ 1 = 1" xml:id="Ch5.F4.pic2.m18">
+                      <xmath xml:id="Ch5.F4.pic2.m18.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m18.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m18.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m18.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m18.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m18.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m18.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(430.88,704.86)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m19">
+                    <xmath xml:id="Ch5.F4.pic2.m19.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,677.46)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m20">
+                    <xmath xml:id="Ch5.F4.pic2.m20.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,691.16)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.10">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m21.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m21.1.1.4.2.3.1">CC</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m21.1.1.4.3.2.3.1">-2</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m21.1.1.6.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m21.1.1.8.3.1">CC</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="238.44" height="10.76" overflow="visible"><math mode="inline" tex="{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\mbox{({\bf CC})}\vee{tP}_{\mbox{$i$-2}}^{1}\!\!=\!\!1\wedge{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\mbox{({\bf CC})}" text="(tW _ [i-1]) ^ 1 = 0 * [(CC)] or (tP _ [i-2]) ^ 1 = 1 and (tW _ [i-1]) ^ 1 = 1 * [(CC)]" xml:id="Ch5.F4.pic2.m21">
+                      <xmath xml:id="Ch5.F4.pic2.m21.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m21.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m21.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m21.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tW</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m21.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m21.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m21.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="238.44" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m21.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m21.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="238.44" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m21.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m21.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(268.99,718.56)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.11">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m22.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1" text="(tP _ [i-1]) ^ 4 = 1" xml:id="Ch5.F4.pic2.m22">
+                      <xmath xml:id="Ch5.F4.pic2.m22.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m22.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m22.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m22.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m22.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m22.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m22.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(188.04,773.35)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.12">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m23.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m23.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m23.1.1.6.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-1}}^{3}\!\!=\!\!1\vee{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0" text="(tP _ [i-1]) ^ 1 = 1 and (tP _ [i-1]) ^ 3 = 1 or (tP _ [i-1]) ^ 1 = 0" xml:id="Ch5.F4.pic2.m23">
+                      <xmath xml:id="Ch5.F4.pic2.m23.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m23.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m23.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m23.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m23.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m23.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m23.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m23.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m23.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m23.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m23.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(107.1,872.98)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.13">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m24.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m24.1.1.4.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\wedge{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!0" text="(tP _ [i-1]) ^ 1 = 0 and (tP _ [i-1]) ^ 2 = 0" xml:id="Ch5.F4.pic2.m24">
+                      <xmath xml:id="Ch5.F4.pic2.m24.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m24.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m24.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m24.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m24.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m24.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m24.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m24.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m24.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,650.06)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m25">
+                    <xmath xml:id="Ch5.F4.pic2.m25.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,622.67)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m26">
+                    <xmath xml:id="Ch5.F4.pic2.m26.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,636.36)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.14">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m27.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m27.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m27.1.1.6.3.1">NN</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="156.21" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1\vee{tW}_{\mbox{$i$-1}}^{2}\!\!=\!\!0\mbox{({\bf NN})}" text="(tP _ [i-1]) ^ 4 = 1 or (tW _ [i-1]) ^ 2 = 0 * [(NN)]" xml:id="Ch5.F4.pic2.m27">
+                      <xmath xml:id="Ch5.F4.pic2.m27.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m27.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m27.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m27.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m27.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m27.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m27.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="156.21" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m27.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m27.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,595.27)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m28">
+                    <xmath xml:id="Ch5.F4.pic2.m28.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,567.87)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m29">
+                    <xmath xml:id="Ch5.F4.pic2.m29.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,581.57)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.15">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m30.1.1.2.2.3.1">-2</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-2}}^{1}\!\!=\!\!1" text="(tP _ [i-2]) ^ 1 = 1" xml:id="Ch5.F4.pic2.m30">
+                      <xmath xml:id="Ch5.F4.pic2.m30.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m30.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m30.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m30.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m30.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m30.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m30.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(268.99,608.97)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.16">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m31.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m31.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m31.1.1.6.3.1">NN</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="156.21" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1\vee{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\mbox{({\bf NN})}" text="(tP _ [i-1]) ^ 4 = 1 or (tW _ [i-1]) ^ 1 = 0 * [(NN)]" xml:id="Ch5.F4.pic2.m31">
+                      <xmath xml:id="Ch5.F4.pic2.m31.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m31.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m31.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m31.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m31.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m31.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m31.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="156.21" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m31.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m31.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,540.47)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.17">leaf</text></g></g><g transform="translate(430.88,513.08)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m32">
+                    <xmath xml:id="Ch5.F4.pic2.m32.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,526.77)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.18">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m33.1.1.2.2.3.1">-2</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m33.1.1.4.3.2.3.1">-2</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-2}}^{1}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-2}}^{2}\!\!=\!\!1" text="(tP _ [i-2]) ^ 1 = 1 and (tP _ [i-2]) ^ 2 = 1" xml:id="Ch5.F4.pic2.m33">
+                      <xmath xml:id="Ch5.F4.pic2.m33.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m33.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m33.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m33.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m33.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m33.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m33.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m33.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m33.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,485.68)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m34">
+                    <xmath xml:id="Ch5.F4.pic2.m34.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,458.28)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m35">
+                    <xmath xml:id="Ch5.F4.pic2.m35.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,471.98)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.19">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m36.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m36.1.1.4.3.2.3.1">-2</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch5.F4.pic2.m36.1.1.6.3.1">ET-prev</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="188.49" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-2}}^{1}\!\!=\!\!1\vee\mbox{ET-prev}\!\!\geq\!\!1" text="(tP _ [i-1]) ^ 2 = 1 and (tP _ [i-2]) ^ 1 = 1 or [ET-prev] &gt;= 1" xml:id="Ch5.F4.pic2.m36">
+                      <xmath xml:id="Ch5.F4.pic2.m36.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m36.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m36.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m36.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m36.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m36.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m36.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="188.49" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m36.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m36.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(268.99,499.38)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.20">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m37.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m37.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m37.1.1.6.3.1">NNP</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="166.71" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\wedge{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\mbox{({\bf NNP})}" text="(tP _ [i-1]) ^ 2 = 1 and (tW _ [i-1]) ^ 1 = 1 * [(NNP)]" xml:id="Ch5.F4.pic2.m37">
+                      <xmath xml:id="Ch5.F4.pic2.m37.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m37.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m37.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m37.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m37.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m37.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m37.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="166.71" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m37.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m37.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(188.04,554.17)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.21">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m38.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m38.1.1.4.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-1}}^{3}\!\!=\!\!0" text="(tP _ [i-1]) ^ 2 = 1 and (tP _ [i-1]) ^ 3 = 0" xml:id="Ch5.F4.pic2.m38">
+                      <xmath xml:id="Ch5.F4.pic2.m38.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m38.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m38.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m38.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m38.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m38.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m38.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m38.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m38.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,430.88)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.22">leaf</text></g></g><g transform="translate(430.88,403.49)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m39">
+                    <xmath xml:id="Ch5.F4.pic2.m39.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,417.19)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.23">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m40.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m40.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m40.1.1.6.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{3}\!\!=\!\!0\wedge{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1\wedge{tP}_{\mbox{$i$-1}}^{7}\!\!=\!\!0" text="(tP _ [i-1]) ^ 3 = 0 and (tP _ [i-1]) ^ 4 = 1 and (tP _ [i-1]) ^ 7 = 0" xml:id="Ch5.F4.pic2.m40">
+                      <xmath xml:id="Ch5.F4.pic2.m40.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m40.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m40.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m40.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m40.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m40.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m40.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m40.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m40.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="168.04" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m40.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m40.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,376.09)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m41">
+                    <xmath xml:id="Ch5.F4.pic2.m41.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,348.69)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.24">leaf</text></g></g><g transform="translate(349.94,362.39)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.25">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m42.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m42.1.1.4.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!0\vee{tP}_{\mbox{$i$-1}}^{3}\!\!=\!\!0" text="(tP _ [i-1]) ^ 2 = 0 or (tP _ [i-1]) ^ 3 = 0" xml:id="Ch5.F4.pic2.m42">
+                      <xmath xml:id="Ch5.F4.pic2.m42.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m42.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m42.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m42.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m42.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m42.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m42.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m42.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m42.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(268.99,389.79)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.26">is <math mode="inline" tex="\mbox{ET-prev}\!\!\geq\!\!2\vee{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\wedge\mbox{ET-prev}\!\!&lt;\!\!3\wedge{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1" text="[ET-prev] &gt;= 2 or (tP _ [i-1]) ^ 2 = 1 and [ET-prev] &lt; 3 and (tP _ [i-1]) ^ 2 = 1" xml:id="Ch5.F4.pic2.m43">
+                      <xmath xml:id="Ch5.F4.pic2.m43.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m43.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m43.1.1.2"><text font="italic" xml:id="Ch5.F4.pic2.m43.1.1.2.1">ET-prev</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m43.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch5.F4.pic2.m43.1.1.6.3.1">ET-prev</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m43.1.1.8.3.2.3.1">-1</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="259.29" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{ET-prev}\!\!\geq\!\!2\vee{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\wedge\mbox{ET-prev}\!\!&lt;\!\!3\wedge{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1" text="[ET-prev] &gt;= 2 or (tP _ [i-1]) ^ 2 = 1 and [ET-prev] &lt; 3 and (tP _ [i-1]) ^ 2 = 1" xml:id="Ch5.F4.pic2.m43">
+                      <xmath xml:id="Ch5.F4.pic2.m43.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m43.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m43.1.1.2"><text font="italic" xml:id="Ch5.F4.pic2.m43.1.1.2.1">ET-prev</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch5.F4.pic2.m43.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m43.1.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmapp xml:id="Ch5.F4.pic2.m43.1.1.4.3.2">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                                <xmtext xml:id="Ch5.F4.pic2.m43.1.1.4.3.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m43.m1">
+                                    <xmath xml:id="Ch5.F4.pic2.m43.m1.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="259.29" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m43.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m43.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(430.88,321.3)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.27">leaf</text></g></g><g transform="translate(430.88,293.9)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m44">
+                    <xmath xml:id="Ch5.F4.pic2.m44.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(349.94,307.6)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.28">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m45.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{5}\!\!=\!\!1" text="(tP _ [i-1]) ^ 5 = 1" xml:id="Ch5.F4.pic2.m45">
+                      <xmath xml:id="Ch5.F4.pic2.m45.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m45.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m45.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m45.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m45.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m45.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m45.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(430.88,266.5)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch5.F4.pic2.m46">
+                    <xmath xml:id="Ch5.F4.pic2.m46.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(430.88,239.1)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.29">leaf</text></g></g><g transform="translate(349.94,252.8)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.30">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m47.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m47.1.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m47.1.1.6.2.3.1">UH_FP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch5.F4.pic2.m47.1.1.6.3.1">ET-prev</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="248.14" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{8}\!\!=\!\!1\wedge{tW}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\mbox{({\bf UH\_FP})}\vee\mbox{ET-prev}\!\!&lt;\!\!3" text="(tP _ [i-1]) ^ 8 = 1 and (tW _ [i-1]) ^ 1 = 0 * [(UH_FP)] or [ET-prev] &lt; 3" xml:id="Ch5.F4.pic2.m47">
+                      <xmath xml:id="Ch5.F4.pic2.m47.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m47.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m47.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m47.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m47.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m47.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m47.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="248.14" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m47.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m47.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(268.99,280.2)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.31">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m48.2.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch5.F4.pic2.m48.2.1.4.3.1">ET-state</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m48.1.1">fp</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m48.2.1.6.3.2.3.1">-1</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="204.96" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{5}\!\!=\!\!1\vee\mbox{ET-state}\!\!\in\!\!\{\mbox{\bf fp$\!$}\}\vee{tP}_{\mbox{$i$-1}}^{6}\!\!=\!\!1" text="(tP _ [i-1]) ^ 5 = 1 or [ET-state] element-of set@([fp]) or (tP _ [i-1]) ^ 6 = 1" xml:id="Ch5.F4.pic2.m48">
+                      <xmath xml:id="Ch5.F4.pic2.m48.2">
+                        <xmapp xml:id="Ch5.F4.pic2.m48.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m48.2.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m48.2.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m48.2.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m48.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m48.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="204.96" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m48.m3">
+                                    <xmath xml:id="Ch5.F4.pic2.m48.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(188.04,334.99)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.32">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m49.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m49.1.1.4.3.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!1\vee{tP}_{\mbox{$i$-1}}^{4}\!\!=\!\!1" text="(tP _ [i-1]) ^ 2 = 1 or (tP _ [i-1]) ^ 4 = 1" xml:id="Ch5.F4.pic2.m49">
+                      <xmath xml:id="Ch5.F4.pic2.m49.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m49.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m49.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m49.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m49.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m49.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m49.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="117.69" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m49.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m49.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(107.1,444.58)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.33">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m50.1.1.2.2.3.1">-1</text></g><g transform="translate(0,12.75) scale(1,-1)"><foreignobject width="67.35" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1" text="(tP _ [i-1]) ^ 1 = 1" xml:id="Ch5.F4.pic2.m50">
+                      <xmath xml:id="Ch5.F4.pic2.m50.1">
+                        <xmapp xml:id="Ch5.F4.pic2.m50.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m50.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m50.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m50.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m50.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m50.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(26.15,658.78)"><g transform="scale(1,-1)"><text xml:id="Ch5.F4.pic2.34">is <text fontsize="70%" xml:id="Ch5.F4.pic2.m51.2.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch5.F4.pic2.m51.2.1.4.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch5.F4.pic2.m51.2.1.6.3.1">ET-state</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch5.F4.pic2.m51.1.1">null</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="220.11" height="10.76" overflow="visible"><math mode="inline" tex="{tP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\vee{tP}_{\mbox{$i$-1}}^{2}\!\!=\!\!0\wedge\mbox{ET-state}\!\!\in\!\!\{\mbox{\bf null$\!$}\}" text="(tP _ [i-1]) ^ 1 = 0 or (tP _ [i-1]) ^ 2 = 0 and [ET-state] element-of set@([null])" xml:id="Ch5.F4.pic2.m51">
+                      <xmath xml:id="Ch5.F4.pic2.m51.2">
+                        <xmapp xml:id="Ch5.F4.pic2.m51.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch5.F4.pic2.m51.2.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch5.F4.pic2.m51.2.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">tP</xmtok>
+                              <xmtext xml:id="Ch5.F4.pic2.m51.2.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m51.m1">
+                                  <xmath xml:id="Ch5.F4.pic2.m51.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="220.11" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch5.F4.pic2.m51.m2">
+                                    <xmath xml:id="Ch5.F4.pic2.m51.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g></g></svg>

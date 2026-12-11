@@ -1,0 +1,834 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="0.00" height="0.00" overflow="visible"><g transform="translate(0,0.00) scale(1,-1)"><g transform="translate(-26.15,-317.56)"><g transform="translate(0,1.33) scale(1,-1)"><foreignobject width="1.33" height="1.33" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m1">
+                    <xmath xml:id="Ch6.F3.pic2.m1.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,968.87)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m2">
+                    <xmath xml:id="Ch6.F3.pic2.m2.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,981.32)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.1">is <math mode="inline" tex="\mbox{AltX}\!\!&lt;\!\!2\wedge\mbox{AltX}\!\!\geq\!\!1" text="[AltX] &lt; 2 and [AltX] &gt;= 1" xml:id="Ch6.F3.pic2.m3">
+                      <xmath xml:id="Ch6.F3.pic2.m3.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m3.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m3.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m3.1.1.2.1">AltX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m3.1.1.4.3.1">AltX</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="118.75" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{AltX}\!\!&lt;\!\!2\wedge\mbox{AltX}\!\!\geq\!\!1" text="[AltX] &lt; 2 and [AltX] &gt;= 1" xml:id="Ch6.F3.pic2.m3">
+                      <xmath xml:id="Ch6.F3.pic2.m3.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m3.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m3.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m3.1.1.2.1">AltX</text></xmtext>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m3.1.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m3.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m3.1.1.4.3.1">AltX</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,943.96)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m4">
+                    <xmath xml:id="Ch6.F3.pic2.m4.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,919.05)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.2">leaf</text></g></g><g transform="translate(364.88,931.51)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.3">is <math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null,r$\!$}\}\vee\mbox{Len}\!\!&lt;\!\!6" text="[PrevC] element-of set@([null,r]) or [Len] &lt; 6" xml:id="Ch6.F3.pic2.m5">
+                      <xmath xml:id="Ch6.F3.pic2.m5.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m5.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m5.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m5.2.1.2.1">PrevC</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m5.1.1">null,r</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m5.2.1.4.3.1">Len</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="157.14" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null,r$\!$}\}\vee\mbox{Len}\!\!&lt;\!\!6" text="[PrevC] element-of set@([null,r]) or [Len] &lt; 6" xml:id="Ch6.F3.pic2.m5">
+                      <xmath xml:id="Ch6.F3.pic2.m5.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m5.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m5.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m5.2.1.2.1">PrevC</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m5.2.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m5.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m5.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m5.1" xml:id="Ch6.F3.pic2.m5.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m5.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m5.1"><text font="bold" xml:id="Ch6.F3.pic2.m5.1.1">null,r</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m5.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m5.2.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="6" role="NUMBER">6</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,956.41)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.4">is <math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!0\wedge\mbox{LP}^{2}\!\!=\!\!0\vee\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0" text="[LP] ^ 1 = 0 and [LP] ^ 2 = 0 or [R] element-of set@([Mod]) and (pP _ [i-1]) ^ 1 = 0" xml:id="Ch6.F3.pic2.m6">
+                      <xmath xml:id="Ch6.F3.pic2.m6.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m6.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m6.2.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m6.2.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.2.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.4.3.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.6.3.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m6.1.1">Mod</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch6.F3.pic2.m6.2.1.8.3.2.3.1">-1</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="227.55" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!0\wedge\mbox{LP}^{2}\!\!=\!\!0\vee\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0" text="[LP] ^ 1 = 0 and [LP] ^ 2 = 0 or [R] element-of set@([Mod]) and (pP _ [i-1]) ^ 1 = 0" xml:id="Ch6.F3.pic2.m6">
+                      <xmath xml:id="Ch6.F3.pic2.m6.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m6.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m6.2.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m6.2.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.2.2.1">LP</text></xmtext>
+                            <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m6.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="0" role="NUMBER">0</xmtok>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m6.2.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m6.2.1.4.3.2"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.4.3.2.1">LP</text></xmtext>
+                              <xmtok fontsize="70%" meaning="2" role="NUMBER">2</xmtok>
+                            </xmapp>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m6.2.1.6">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="0" role="NUMBER">0</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m6.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m6.2.1.6.3.1">R</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m6.2.1.8">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m6.2.1.8.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m6.2.1.8.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m6.1" xml:id="Ch6.F3.pic2.m6.2.1.8.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m6.2.1.8.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m6.1"><text font="bold" xml:id="Ch6.F3.pic2.m6.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m6.2.1.8.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmapp xml:id="Ch6.F3.pic2.m6.2.1.8.3.2">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" role="UNKNOWN">pP</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m6.2.1.8.3.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m6.m2">
+                                    <xmath xml:id="Ch6.F3.pic2.m6.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(449.56,894.15)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.5">leaf</text></g></g><g transform="translate(449.56,869.24)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m7">
+                    <xmath xml:id="Ch6.F3.pic2.m7.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,881.69)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.6">is <text fontsize="70%" xml:id="Ch6.F3.pic2.m8.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m8.1.1.4.3.1">Len</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="114.64" height="10.76" overflow="visible"><math mode="inline" tex="{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\vee\mbox{Len}\!\!\geq\!\!7" text="(pP _ [i-1]) ^ 1 = 1 or [Len] &gt;= 7" xml:id="Ch6.F3.pic2.m8">
+                      <xmath xml:id="Ch6.F3.pic2.m8.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m8.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m8.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch6.F3.pic2.m8.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">pP</xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m8.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m8.m1">
+                                  <xmath xml:id="Ch6.F3.pic2.m8.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(449.56,844.33)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.7">leaf</text></g></g><g transform="translate(449.56,819.43)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m9">
+                    <xmath xml:id="Ch6.F3.pic2.m9.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,831.88)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.8">is <math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1" text="[R] element-of set@([Mod]) and (pP _ [i-1]) ^ 1 = 1" xml:id="Ch6.F3.pic2.m10">
+                      <xmath xml:id="Ch6.F3.pic2.m10.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m10.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m10.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m10.2.1.2.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m10.1.1">Mod</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch6.F3.pic2.m10.2.1.4.3.2.3.1">-1</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="133.63" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1" text="[R] element-of set@([Mod]) and (pP _ [i-1]) ^ 1 = 1" xml:id="Ch6.F3.pic2.m10">
+                      <xmath xml:id="Ch6.F3.pic2.m10.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m10.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m10.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m10.2.1.2.1">R</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m10.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m10.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m10.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m10.1" xml:id="Ch6.F3.pic2.m10.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m10.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m10.1"><text font="bold" xml:id="Ch6.F3.pic2.m10.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m10.2.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmapp xml:id="Ch6.F3.pic2.m10.2.1.4.3.2">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" role="UNKNOWN">pP</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m10.2.1.4.3.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m10.m2">
+                                    <xmath xml:id="Ch6.F3.pic2.m10.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(280.2,856.79)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.9">is <math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{Len}\!\!\geq\!\!3" text="[R] element-of set@([Mod]) and [Len] &gt;= 3" xml:id="Ch6.F3.pic2.m11">
+                      <xmath xml:id="Ch6.F3.pic2.m11.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m11.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m11.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m11.2.1.2.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m11.1.1">Mod</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m11.2.1.4.3.1">Len</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="125.79" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{Len}\!\!\geq\!\!3" text="[R] element-of set@([Mod]) and [Len] &gt;= 3" xml:id="Ch6.F3.pic2.m11">
+                      <xmath xml:id="Ch6.F3.pic2.m11.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m11.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m11.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m11.2.1.2.1">R</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m11.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m11.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m11.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m11.1" xml:id="Ch6.F3.pic2.m11.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m11.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m11.1"><text font="bold" xml:id="Ch6.F3.pic2.m11.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m11.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m11.2.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="3" role="NUMBER">3</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(195.52,906.6)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.10">is <math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1\vee\mbox{RRest}\!\!\geq\!\!6\wedge\mbox{Len}\!\!\geq\!\!3\wedge\mbox{Len}\!\!&lt;\!\!8\wedge\mbox{ALen}\!\!&lt;\!\!3" text="[AltX] &gt;= 1 or [RRest] &gt;= 6 and [Len] &gt;= 3 and [Len] &lt; 8 and [ALen] &lt; 3" xml:id="Ch6.F3.pic2.m12">
+                      <xmath xml:id="Ch6.F3.pic2.m12.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m12.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.2.1">AltX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.4.3.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.6.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.8.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.10.3.1">ALen</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="270.59" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1\vee\mbox{RRest}\!\!\geq\!\!6\wedge\mbox{Len}\!\!\geq\!\!3\wedge\mbox{Len}\!\!&lt;\!\!8\wedge\mbox{ALen}\!\!&lt;\!\!3" text="[AltX] &gt;= 1 or [RRest] &gt;= 6 and [Len] &gt;= 3 and [Len] &lt; 8 and [ALen] &lt; 3" xml:id="Ch6.F3.pic2.m12">
+                      <xmath xml:id="Ch6.F3.pic2.m12.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m12.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.2.1">AltX</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m12.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="1" role="NUMBER">1</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.4.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m12.1.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="6" role="NUMBER">6</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.6.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m12.1.1.8">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.8.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m12.1.1.10">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="8" role="NUMBER">8</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m12.1.1.10.3"><text font="italic" xml:id="Ch6.F3.pic2.m12.1.1.10.3.1">ALen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="3" role="NUMBER">3</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,794.52)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m13">
+                    <xmath xml:id="Ch6.F3.pic2.m13.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,769.61)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m14">
+                    <xmath xml:id="Ch6.F3.pic2.m14.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,782.07)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.11">is <math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!0\wedge\mbox{Len}\!\!&lt;\!\!3\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\wedge{pP}_{\mbox{$i$-1}}^{2}\!\!=\!\!0\wedge{pP}_{\mbox{$i$-1}}^{3}\!\!=\!\!1" text="[LP] ^ 1 = 0 and [Len] &lt; 3 and (pP _ [i-1]) ^ 1 = 0 and (pP _ [i-1]) ^ 2 = 0 and (pP _ [i-1]) ^ 3 = 1" xml:id="Ch6.F3.pic2.m15">
+                      <xmath xml:id="Ch6.F3.pic2.m15.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m15.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m15.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m15.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m15.1.1.2.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m15.1.1.4.3.1">Len</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch6.F3.pic2.m15.1.1.6.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch6.F3.pic2.m15.1.1.8.3.2.3.1">-1</text></g><g transform="scale(1,-1)"><text fontsize="70%" xml:id="Ch6.F3.pic2.m15.1.1.10.3.2.3.1">-1</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="267.00" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!0\wedge\mbox{Len}\!\!&lt;\!\!3\wedge{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!0\wedge{pP}_{\mbox{$i$-1}}^{2}\!\!=\!\!0\wedge{pP}_{\mbox{$i$-1}}^{3}\!\!=\!\!1" text="[LP] ^ 1 = 0 and [Len] &lt; 3 and (pP _ [i-1]) ^ 1 = 0 and (pP _ [i-1]) ^ 2 = 0 and (pP _ [i-1]) ^ 3 = 1" xml:id="Ch6.F3.pic2.m15">
+                      <xmath xml:id="Ch6.F3.pic2.m15.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m15.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m15.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m15.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m15.1.1.2.2.1">LP</text></xmtext>
+                            <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m15.1.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="0" role="NUMBER">0</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m15.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m15.1.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m15.1.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m15.1.1.6.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmapp xml:id="Ch6.F3.pic2.m15.1.1.6.3.2">
+                                <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                                <xmtok font="italic" role="UNKNOWN">pP</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m15.1.1.6.3.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m15.m1">
+                                    <xmath xml:id="Ch6.F3.pic2.m15.m1.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="267.00" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m15.m2">
+                                    <xmath xml:id="Ch6.F3.pic2.m15.m2.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="267.00" height="10.76" overflow="visible"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m15.m3">
+                                    <xmath xml:id="Ch6.F3.pic2.m15.m3.1">
+                                      <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                    </xmath>
+                                  </math></foreignobject></g></g><g transform="translate(449.56,744.71)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.12">leaf</text></g></g><g transform="translate(449.56,719.8)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.13">leaf</text></g></g><g transform="translate(364.88,732.25)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.14">is <text fontsize="70%" xml:id="Ch6.F3.pic2.m16.1.1.2.2.3.1">-1</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m16.1.1.4.3.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m16.1.1.6.3.1">ALen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m16.1.1.8.3.2.1">LP</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="218.38" height="10.76" overflow="visible"><math mode="inline" tex="{pP}_{\mbox{$i$-1}}^{1}\!\!=\!\!1\vee\mbox{LP}^{1}\!\!=\!\!1\wedge\mbox{ALen}\!\!\geq\!\!2\wedge\mbox{LP}^{1}\!\!=\!\!1" text="(pP _ [i-1]) ^ 1 = 1 or [LP] ^ 1 = 1 and [ALen] &gt;= 2 and [LP] ^ 1 = 1" xml:id="Ch6.F3.pic2.m16">
+                      <xmath xml:id="Ch6.F3.pic2.m16.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m16.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m16.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmapp xml:id="Ch6.F3.pic2.m16.1.1.2.2">
+                              <xmtok role="SUBSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtok font="italic" role="UNKNOWN">pP</xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m16.1.1.2.2.3"><math mode="inline" tex="i" text="i" xml:id="Ch6.F3.pic2.m16.m1">
+                                  <xmath xml:id="Ch6.F3.pic2.m16.m1.1">
+                                    <xmtok font="italic" fontsize="70%" role="UNKNOWN">i</xmtok>
+                                  </xmath>
+                                </math></foreignobject></g></g><g transform="translate(280.2,757.16)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.15">is <math mode="inline" tex="\mbox{RLen}\!\!&lt;\!\!2" text="[RLen] &lt; 2" xml:id="Ch6.F3.pic2.m17">
+                      <xmath xml:id="Ch6.F3.pic2.m17.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m17.1.1">
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m17.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m17.1.1.2.1">RLen</text></g><g transform="translate(0,9.70) scale(1,-1)"><foreignobject width="71.60" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{RLen}\!\!&lt;\!\!2" text="[RLen] &lt; 2" xml:id="Ch6.F3.pic2.m17">
+                      <xmath xml:id="Ch6.F3.pic2.m17.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m17.1.1">
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m17.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m17.1.1.2.1">RLen</text></xmtext>
+                          <xmtok meaning="2" role="NUMBER">2</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,694.89)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.16">leaf</text></g></g><g transform="translate(195.52,726.03)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.17">is <math mode="inline" tex="\mbox{ALen}\!\!&lt;\!\!3\wedge\mbox{RRest}\!\!\geq\!\!2\wedge\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null,m$\!$}\}\wedge\mbox{RLen}\!\!&lt;\!\!3" text="[ALen] &lt; 3 and [RRest] &gt;= 2 and [PrevC] element-of set@([null,m]) and [RLen] &lt; 3" xml:id="Ch6.F3.pic2.m18">
+                      <xmath xml:id="Ch6.F3.pic2.m18.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m18.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m18.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.2.1">ALen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.4.3.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.6.3.1">PrevC</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m18.1.1">null,m</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.8.3.1">RLen</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="286.26" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{ALen}\!\!&lt;\!\!3\wedge\mbox{RRest}\!\!\geq\!\!2\wedge\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null,m$\!$}\}\wedge\mbox{RLen}\!\!&lt;\!\!3" text="[ALen] &lt; 3 and [RRest] &gt;= 2 and [PrevC] element-of set@([null,m]) and [RLen] &lt; 3" xml:id="Ch6.F3.pic2.m18">
+                      <xmath xml:id="Ch6.F3.pic2.m18.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m18.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m18.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.2.1">ALen</text></xmtext>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m18.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m18.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.4.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m18.2.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m18.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.6.3.1">PrevC</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m18.2.1.8">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m18.2.1.8.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m18.2.1.8.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m18.1" xml:id="Ch6.F3.pic2.m18.2.1.8.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m18.2.1.8.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m18.1"><text font="bold" xml:id="Ch6.F3.pic2.m18.1.1">null,m</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m18.2.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m18.2.1.8.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="3" role="NUMBER">3</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(110.83,816.94)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.18">is <math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1\vee\mbox{RRest}\!\!\geq\!\!3\wedge\mbox{RRest}\!\!\geq\!\!2\wedge\mbox{RLen}\!\!&lt;\!\!5" text="[AltX] &gt;= 1 or [RRest] &gt;= 3 and [RRest] &gt;= 2 and [RLen] &lt; 5" xml:id="Ch6.F3.pic2.m19">
+                      <xmath xml:id="Ch6.F3.pic2.m19.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m19.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m19.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.2.1">AltX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.4.3.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.6.3.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.8.3.1">RLen</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="238.97" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1\vee\mbox{RRest}\!\!\geq\!\!3\wedge\mbox{RRest}\!\!\geq\!\!2\wedge\mbox{RLen}\!\!&lt;\!\!5" text="[AltX] &gt;= 1 or [RRest] &gt;= 3 and [RRest] &gt;= 2 and [RLen] &lt; 5" xml:id="Ch6.F3.pic2.m19">
+                      <xmath xml:id="Ch6.F3.pic2.m19.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m19.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m19.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.2.1">AltX</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m19.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="1" role="NUMBER">1</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m19.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.4.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m19.1.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m19.1.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.6.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m19.1.1.8">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m19.1.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m19.1.1.8.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="5" role="NUMBER">5</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(364.88,669.99)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.19">leaf</text></g></g><g transform="translate(449.56,645.08)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.20">leaf</text></g></g><g transform="translate(449.56,620.17)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.21">leaf</text></g></g><g transform="translate(364.88,632.63)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.22">is <math mode="inline" tex="\mbox{RRest}\!\!\geq\!\!4\vee\mbox{RLen}\!\!&lt;\!\!2" text="[RRest] &gt;= 4 or [RLen] &lt; 2" xml:id="Ch6.F3.pic2.m20">
+                      <xmath xml:id="Ch6.F3.pic2.m20.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m20.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m20.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m20.1.1.2.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m20.1.1.4.3.1">RLen</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="129.91" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{RRest}\!\!\geq\!\!4\vee\mbox{RLen}\!\!&lt;\!\!2" text="[RRest] &gt;= 4 or [RLen] &lt; 2" xml:id="Ch6.F3.pic2.m20">
+                      <xmath xml:id="Ch6.F3.pic2.m20.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m20.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m20.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m20.1.1.2.1">RRest</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m20.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="4" role="NUMBER">4</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m20.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m20.1.1.4.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="2" role="NUMBER">2</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,651.31)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.23">is <math mode="inline" tex="\mbox{Len}\!\!\geq\!\!3\wedge\mbox{RLen}\!\!&lt;\!\!1" text="[Len] &gt;= 3 and [RLen] &lt; 1" xml:id="Ch6.F3.pic2.m21">
+                      <xmath xml:id="Ch6.F3.pic2.m21.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m21.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m21.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m21.1.1.2.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m21.1.1.4.3.1">RLen</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="116.50" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{Len}\!\!\geq\!\!3\wedge\mbox{RLen}\!\!&lt;\!\!1" text="[Len] &gt;= 3 and [RLen] &lt; 1" xml:id="Ch6.F3.pic2.m21">
+                      <xmath xml:id="Ch6.F3.pic2.m21.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m21.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m21.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m21.1.1.2.1">Len</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m21.1.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m21.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m21.1.1.4.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,595.27)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m22">
+                    <xmath xml:id="Ch6.F3.pic2.m22.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,570.36)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.24">leaf</text></g></g><g transform="translate(364.88,582.81)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.25">is <math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!1\vee\mbox{LP}^{2}\!\!=\!\!1" text="[LP] ^ 1 = 1 or [LP] ^ 2 = 1" xml:id="Ch6.F3.pic2.m23">
+                      <xmath xml:id="Ch6.F3.pic2.m23.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m23.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m23.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m23.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m23.1.1.2.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m23.1.1.4.3.2.1">LP</text></g><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="110.92" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!1\vee\mbox{LP}^{2}\!\!=\!\!1" text="[LP] ^ 1 = 1 or [LP] ^ 2 = 1" xml:id="Ch6.F3.pic2.m23">
+                      <xmath xml:id="Ch6.F3.pic2.m23.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m23.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m23.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m23.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m23.1.1.2.2.1">LP</text></xmtext>
+                            <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m23.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="1" role="NUMBER">1</xmtok>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m23.1.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m23.1.1.4.3.2"><text font="italic" xml:id="Ch6.F3.pic2.m23.1.1.4.3.2.1">LP</text></xmtext>
+                              <xmtok fontsize="70%" meaning="2" role="NUMBER">2</xmtok>
+                            </xmapp>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,545.45)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m24">
+                    <xmath xml:id="Ch6.F3.pic2.m24.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,520.55)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.26">leaf</text></g></g><g transform="translate(364.88,533)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.27">is <math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null$\!$}\}" text="[PrevC] element-of set@([null])" xml:id="Ch6.F3.pic2.m25">
+                      <xmath xml:id="Ch6.F3.pic2.m25.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m25.2.1">
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m25.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m25.2.1.2.1">PrevC</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m25.1.1">null</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="104.67" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null$\!$}\}" text="[PrevC] element-of set@([null])" xml:id="Ch6.F3.pic2.m25">
+                      <xmath xml:id="Ch6.F3.pic2.m25.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m25.2.1">
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m25.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m25.2.1.2.1">PrevC</text></xmtext>
+                          <xmdual xml:id="Ch6.F3.pic2.m25.2.1.3">
+                            <xmapp xml:id="Ch6.F3.pic2.m25.2.1.3.1">
+                              <xmtok meaning="set"></xmtok>
+                              <xmref idref="Ch6.F3.pic2.m25.1" xml:id="Ch6.F3.pic2.m25.2.1.3.1.2"></xmref>
+                            </xmapp>
+                            <xmwrap xml:id="Ch6.F3.pic2.m25.2.1.3.2">
+                              <xmtok role="OPEN" stretchy="false">{</xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m25.1"><text font="bold" xml:id="Ch6.F3.pic2.m25.1.1">null</text></xmtext>
+                              <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                            </xmwrap>
+                          </xmdual>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,557.91)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.28">is <math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null$\!$}\}\vee\mbox{Len}\!\!&lt;\!\!9\wedge\mbox{RepX}\!\!&lt;\!\!3" text="[PrevC] element-of set@([null]) or [Len] &lt; 9 and [RepX] &lt; 3" xml:id="Ch6.F3.pic2.m26">
+                      <xmath xml:id="Ch6.F3.pic2.m26.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m26.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m26.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.2.1">PrevC</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m26.1.1">null</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.4.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.6.3.1">RepX</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="202.04" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{PrevC}\!\!\in\!\!\{\mbox{\bf null$\!$}\}\vee\mbox{Len}\!\!&lt;\!\!9\wedge\mbox{RepX}\!\!&lt;\!\!3" text="[PrevC] element-of set@([null]) or [Len] &lt; 9 and [RepX] &lt; 3" xml:id="Ch6.F3.pic2.m26">
+                      <xmath xml:id="Ch6.F3.pic2.m26.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m26.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m26.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.2.1">PrevC</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m26.2.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m26.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m26.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m26.1" xml:id="Ch6.F3.pic2.m26.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m26.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m26.1"><text font="bold" xml:id="Ch6.F3.pic2.m26.1.1">null</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m26.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m26.2.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="9" role="NUMBER">9</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m26.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m26.2.1.6.3.1">RepX</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="3" role="NUMBER">3</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(195.52,605.23)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.29">is <math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{RLen}\!\!&lt;\!\!3\wedge\mbox{RepX}\!\!&lt;\!\!3\vee\mbox{RRest}\!\!\geq\!\!12" text="[R] element-of set@([Mod]) and [RLen] &lt; 3 and [RepX] &lt; 3 or [RRest] &gt;= 12" xml:id="Ch6.F3.pic2.m27">
+                      <xmath xml:id="Ch6.F3.pic2.m27.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m27.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m27.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.2.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m27.1.1">Mod</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.4.3.1">RLen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.6.3.1">RepX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.8.3.1">RRest</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="255.84" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{RLen}\!\!&lt;\!\!3\wedge\mbox{RepX}\!\!&lt;\!\!3\vee\mbox{RRest}\!\!\geq\!\!12" text="[R] element-of set@([Mod]) and [RLen] &lt; 3 and [RepX] &lt; 3 or [RRest] &gt;= 12" xml:id="Ch6.F3.pic2.m27">
+                      <xmath xml:id="Ch6.F3.pic2.m27.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m27.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m27.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.2.1">R</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m27.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m27.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m27.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m27.1" xml:id="Ch6.F3.pic2.m27.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m27.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m27.1"><text font="bold" xml:id="Ch6.F3.pic2.m27.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m27.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.4.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m27.2.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m27.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.6.3.1">RepX</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m27.2.1.8">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m27.2.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m27.2.1.8.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="12" role="NUMBER">12</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,495.64)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.30">leaf</text></g></g><g transform="translate(449.56,470.73)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m28">
+                    <xmath xml:id="Ch6.F3.pic2.m28.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,483.19)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.31">is <math mode="inline" tex="\mbox{RLen}\!\!&lt;\!\!1\vee\mbox{Len}\!\!&lt;\!\!4\vee\mbox{ALen}\!\!\geq\!\!3\vee\mbox{Len}\!\!\geq\!\!8\vee\mbox{RRest}\!\!\geq\!\!4\vee\mbox{RLen}\!\!\geq\!\!5" text="[RLen] &lt; 1 or [Len] &lt; 4 or [ALen] &gt;= 3 or [Len] &gt;= 8 or [RRest] &gt;= 4 or [RLen] &gt;= 5" xml:id="Ch6.F3.pic2.m29">
+                      <xmath xml:id="Ch6.F3.pic2.m29.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m29.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.2.1">RLen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.4.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.6.3.1">ALen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.8.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.10.3.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.12.3.1">RLen</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="328.77" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{RLen}\!\!&lt;\!\!1\vee\mbox{Len}\!\!&lt;\!\!4\vee\mbox{ALen}\!\!\geq\!\!3\vee\mbox{Len}\!\!\geq\!\!8\vee\mbox{RRest}\!\!\geq\!\!4\vee\mbox{RLen}\!\!\geq\!\!5" text="[RLen] &lt; 1 or [Len] &lt; 4 or [ALen] &gt;= 3 or [Len] &gt;= 8 or [RRest] &gt;= 4 or [RLen] &gt;= 5" xml:id="Ch6.F3.pic2.m29">
+                      <xmath xml:id="Ch6.F3.pic2.m29.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m29.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.2.1">RLen</text></xmtext>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m29.1.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="1" role="NUMBER">1</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m29.1.1.6">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="4" role="NUMBER">4</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.6.3.1">ALen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m29.1.1.8">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="3" role="NUMBER">3</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.8.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m29.1.1.10">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="8" role="NUMBER">8</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.10.3"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.10.3.1">RRest</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m29.1.1.12">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="4" role="NUMBER">4</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m29.1.1.12.3"><text font="italic" xml:id="Ch6.F3.pic2.m29.1.1.12.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="5" role="NUMBER">5</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,445.83)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.32">leaf</text></g></g><g transform="translate(449.56,420.92)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m30">
+                    <xmath xml:id="Ch6.F3.pic2.m30.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,433.37)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.33">is <math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{LP}^{1}\!\!=\!\!1" text="[R] element-of set@([Mod]) and [LP] ^ 1 = 1" xml:id="Ch6.F3.pic2.m31">
+                      <xmath xml:id="Ch6.F3.pic2.m31.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m31.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m31.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m31.2.1.2.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m31.1.1">Mod</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m31.2.1.4.3.2.1">LP</text></g><g transform="translate(0,14.08) scale(1,-1)"><foreignobject width="127.92" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{LP}^{1}\!\!=\!\!1" text="[R] element-of set@([Mod]) and [LP] ^ 1 = 1" xml:id="Ch6.F3.pic2.m31">
+                      <xmath xml:id="Ch6.F3.pic2.m31.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m31.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m31.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m31.2.1.2.1">R</text></xmtext>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m31.2.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m31.2.1.4.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m31.2.1.4.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m31.1" xml:id="Ch6.F3.pic2.m31.2.1.4.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m31.2.1.4.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m31.1"><text font="bold" xml:id="Ch6.F3.pic2.m31.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m31.2.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m31.2.1.4.3.2"><text font="italic" xml:id="Ch6.F3.pic2.m31.2.1.4.3.2.1">LP</text></xmtext>
+                              <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                            </xmapp>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,458.28)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.34">is <math mode="inline" tex="\mbox{RRest}\!\!&lt;\!\!2\vee\mbox{RepX}\!\!\geq\!\!2\wedge\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{Len}\!\!\geq\!\!3" text="[RRest] &lt; 2 or [RepX] &gt;= 2 and [R] element-of set@([Mod]) and [Len] &gt;= 3" xml:id="Ch6.F3.pic2.m32">
+                      <xmath xml:id="Ch6.F3.pic2.m32.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m32.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m32.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.2.1">RRest</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.4.3.1">RepX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.6.3.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m32.1.1">Mod</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.8.3.1">Len</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="239.50" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{RRest}\!\!&lt;\!\!2\vee\mbox{RepX}\!\!\geq\!\!2\wedge\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\wedge\mbox{Len}\!\!\geq\!\!3" text="[RRest] &lt; 2 or [RepX] &gt;= 2 and [R] element-of set@([Mod]) and [Len] &gt;= 3" xml:id="Ch6.F3.pic2.m32">
+                      <xmath xml:id="Ch6.F3.pic2.m32.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m32.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m32.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.2.1">RRest</text></xmtext>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m32.2.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m32.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.4.3.1">RepX</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m32.2.1.6">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m32.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.6.3.1">R</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m32.2.1.8">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m32.2.1.8.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m32.2.1.8.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m32.1" xml:id="Ch6.F3.pic2.m32.2.1.8.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m32.2.1.8.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m32.1"><text font="bold" xml:id="Ch6.F3.pic2.m32.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m32.2.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m32.2.1.8.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="3" role="NUMBER">3</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,396.01)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m33">
+                    <xmath xml:id="Ch6.F3.pic2.m33.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,371.11)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.35">leaf</text></g></g><g transform="translate(364.88,383.56)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.36">is <math mode="inline" tex="\mbox{Len}\!\!\geq\!\!6\wedge\mbox{Len}\!\!&lt;\!\!7\vee\mbox{Len}\!\!&lt;\!\!4" text="[Len] &gt;= 6 and [Len] &lt; 7 or [Len] &lt; 4" xml:id="Ch6.F3.pic2.m34">
+                      <xmath xml:id="Ch6.F3.pic2.m34.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m34.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m34.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.2.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.4.3.1">Len</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.6.3.1">Len</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="151.56" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{Len}\!\!\geq\!\!6\wedge\mbox{Len}\!\!&lt;\!\!7\vee\mbox{Len}\!\!&lt;\!\!4" text="[Len] &gt;= 6 and [Len] &lt; 7 or [Len] &lt; 4" xml:id="Ch6.F3.pic2.m34">
+                      <xmath xml:id="Ch6.F3.pic2.m34.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m34.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m34.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.2.1">Len</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m34.1.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="6" role="NUMBER">6</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m34.1.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.4.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m34.1.1.6">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="7" role="NUMBER">7</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m34.1.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m34.1.1.6.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtok meaning="4" role="NUMBER">4</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(449.56,346.2)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m35">
+                    <xmath xml:id="Ch6.F3.pic2.m35.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(449.56,321.3)"><g transform="translate(0,11.96) scale(1,-1)"><foreignobject width="25.50" height="9.30" overflow="visible"><math mode="inline" tex="\cdots" text="cdots" xml:id="Ch6.F3.pic2.m36">
+                    <xmath xml:id="Ch6.F3.pic2.m36.1">
+                      <xmtok name="cdots" role="ELIDEOP">⋯</xmtok>
+                    </xmath>
+                  </math></foreignobject></g></g><g transform="translate(364.88,333.75)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.37">is <math mode="inline" tex="\mbox{LP}^{2}\!\!=\!\!1\wedge\mbox{LP}^{3}\!\!=\!\!0\vee\mbox{RLen}\!\!\geq\!\!2\vee\mbox{ALen}\!\!\geq\!\!2" text="[LP] ^ 2 = 1 and [LP] ^ 3 = 0 or [RLen] &gt;= 2 or [ALen] &gt;= 2" xml:id="Ch6.F3.pic2.m37">
+                      <xmath xml:id="Ch6.F3.pic2.m37.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m37.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m37.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m37.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.2.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.4.3.2.1">LP</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.6.3.1">RLen</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.8.3.1">ALen</text></g><g transform="translate(0,12.62) scale(1,-1)"><foreignobject width="220.11" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{LP}^{2}\!\!=\!\!1\wedge\mbox{LP}^{3}\!\!=\!\!0\vee\mbox{RLen}\!\!\geq\!\!2\vee\mbox{ALen}\!\!\geq\!\!2" text="[LP] ^ 2 = 1 and [LP] ^ 3 = 0 or [RLen] &gt;= 2 or [ALen] &gt;= 2" xml:id="Ch6.F3.pic2.m37">
+                      <xmath xml:id="Ch6.F3.pic2.m37.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m37.1.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m37.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m37.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.2.2.1">LP</text></xmtext>
+                            <xmtok fontsize="70%" meaning="2" role="NUMBER">2</xmtok>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m37.1.1.4">
+                            <xmtok meaning="and" name="wedge" role="ADDOP">∧</xmtok>
+                            <xmtok meaning="1" role="NUMBER">1</xmtok>
+                            <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m37.1.1.4.3">
+                              <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                              <xmtext xml:id="Ch6.F3.pic2.m37.1.1.4.3.2"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.4.3.2.1">LP</text></xmtext>
+                              <xmtok fontsize="70%" meaning="3" role="NUMBER">3</xmtok>
+                            </xmapp>
+                          </xmapp>
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m37.1.1.6">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="0" role="NUMBER">0</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m37.1.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.6.3.1">RLen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m37.1.1.8">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m37.1.1.8.3"><text font="italic" xml:id="Ch6.F3.pic2.m37.1.1.8.3.1">ALen</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="2" role="NUMBER">2</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(280.2,358.66)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.38">is <math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!1" text="[LP] ^ 1 = 1" xml:id="Ch6.F3.pic2.m38">
+                      <xmath xml:id="Ch6.F3.pic2.m38.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m38.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m38.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m38.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m38.1.1.2.2.1">LP</text></g><g transform="translate(0,10.76) scale(1,-1)"><foreignobject width="64.03" height="10.76" overflow="visible"><math mode="inline" tex="\mbox{LP}^{1}\!\!=\!\!1" text="[LP] ^ 1 = 1" xml:id="Ch6.F3.pic2.m38">
+                      <xmath xml:id="Ch6.F3.pic2.m38.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m38.1.1">
+                          <xmtok meaning="equals" role="RELOP">=</xmtok>
+                          <xmapp rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m38.1.1.2">
+                            <xmtok role="SUPERSCRIPTOP" scriptpos="post1"></xmtok>
+                            <xmtext xml:id="Ch6.F3.pic2.m38.1.1.2.2"><text font="italic" xml:id="Ch6.F3.pic2.m38.1.1.2.2.1">LP</text></xmtext>
+                            <xmtok fontsize="70%" meaning="1" role="NUMBER">1</xmtok>
+                          </xmapp>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(195.52,408.47)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.39">is <math mode="inline" tex="\mbox{RepX}\!\!\geq\!\!2\vee\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\vee\mbox{Len}\!\!\geq\!\!8" text="[RepX] &gt;= 2 or [R] element-of set@([Mod]) or [Len] &gt;= 8" xml:id="Ch6.F3.pic2.m39">
+                      <xmath xml:id="Ch6.F3.pic2.m39.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m39.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m39.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.2.1">RepX</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.4.3.1">R</text></g><g transform="scale(1,-1)"><text font="bold" xml:id="Ch6.F3.pic2.m39.1.1">Mod</text></g><g transform="scale(1,-1)"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.6.3.1">Len</text></g><g transform="translate(0,13.28) scale(1,-1)"><foreignobject width="181.19" height="9.96" overflow="visible"><math mode="inline" tex="\mbox{RepX}\!\!\geq\!\!2\vee\mbox{R}\!\!\in\!\!\{\mbox{\bf Mod$\!$}\}\vee\mbox{Len}\!\!\geq\!\!8" text="[RepX] &gt;= 2 or [R] element-of set@([Mod]) or [Len] &gt;= 8" xml:id="Ch6.F3.pic2.m39">
+                      <xmath xml:id="Ch6.F3.pic2.m39.2">
+                        <xmapp xml:id="Ch6.F3.pic2.m39.2.1">
+                          <xmtok meaning="multirelation"></xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m39.2.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.2.1">RepX</text></xmtext>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m39.2.1.4">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmtok meaning="2" role="NUMBER">2</xmtok>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m39.2.1.4.3"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.4.3.1">R</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="element-of" name="in" role="RELOP" rpadding="-3.4pt">∈</xmtok>
+                          <xmapp xml:id="Ch6.F3.pic2.m39.2.1.6">
+                            <xmtok meaning="or" name="vee" role="ADDOP">∨</xmtok>
+                            <xmdual xml:id="Ch6.F3.pic2.m39.2.1.6.2">
+                              <xmapp xml:id="Ch6.F3.pic2.m39.2.1.6.2.1">
+                                <xmtok meaning="set"></xmtok>
+                                <xmref idref="Ch6.F3.pic2.m39.1" xml:id="Ch6.F3.pic2.m39.2.1.6.2.1.2"></xmref>
+                              </xmapp>
+                              <xmwrap xml:id="Ch6.F3.pic2.m39.2.1.6.2.2">
+                                <xmtok role="OPEN" stretchy="false">{</xmtok>
+                                <xmtext xml:id="Ch6.F3.pic2.m39.1"><text font="bold" xml:id="Ch6.F3.pic2.m39.1.1">Mod</text></xmtext>
+                                <xmtok role="CLOSE" stretchy="false">}</xmtok>
+                              </xmwrap>
+                            </xmdual>
+                            <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m39.2.1.6.3"><text font="italic" xml:id="Ch6.F3.pic2.m39.2.1.6.3.1">Len</text></xmtext>
+                          </xmapp>
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtok meaning="8" role="NUMBER">8</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(110.83,506.85)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.40">is <math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1" text="[AltX] &gt;= 1" xml:id="Ch6.F3.pic2.m40">
+                      <xmath xml:id="Ch6.F3.pic2.m40.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m40.1.1">
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m40.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m40.1.1.2.1">AltX</text></g><g transform="translate(0,11.03) scale(1,-1)"><foreignobject width="67.88" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{AltX}\!\!\geq\!\!1" text="[AltX] &gt;= 1" xml:id="Ch6.F3.pic2.m40">
+                      <xmath xml:id="Ch6.F3.pic2.m40.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m40.1.1">
+                          <xmtok meaning="greater-than-or-equals" name="geq" role="RELOP">≥</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m40.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m40.1.1.2.1">AltX</text></xmtext>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g><g transform="translate(26.15,662.52)"><g transform="scale(1,-1)"><text xml:id="Ch6.F3.pic2.41">is <math mode="inline" tex="\mbox{RepX}\!\!&lt;\!\!1" text="[RepX] &lt; 1" xml:id="Ch6.F3.pic2.m41">
+                      <xmath xml:id="Ch6.F3.pic2.m41.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m41.1.1">
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m41.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m41.1.1.2.1">RepX</text></g><g transform="translate(0,11.69) scale(1,-1)"><foreignobject width="72.40" height="9.17" overflow="visible"><math mode="inline" tex="\mbox{RepX}\!\!&lt;\!\!1" text="[RepX] &lt; 1" xml:id="Ch6.F3.pic2.m41">
+                      <xmath xml:id="Ch6.F3.pic2.m41.1">
+                        <xmapp xml:id="Ch6.F3.pic2.m41.1.1">
+                          <xmtok meaning="less-than" role="RELOP">&lt;</xmtok>
+                          <xmtext rpadding="-3.4pt" xml:id="Ch6.F3.pic2.m41.1.1.2"><text font="italic" xml:id="Ch6.F3.pic2.m41.1.1.2.1">RepX</text></xmtext>
+                          <xmtok meaning="1" role="NUMBER">1</xmtok>
+                        </xmapp>
+                      </xmath>
+                    </math></foreignobject></g></g></g></svg>
