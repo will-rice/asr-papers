@@ -359,6 +359,8 @@ running time backwards. This circuit representation is at the core of
 our construction of quantum turbo-codes, it greatly simplifies all
 definition and analysis.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-1.svg)
+
 Fig. 1: Circuit representation of encoder $`(l:s)V=p`$. Slashed wires
 with integer superscript $`j`$ indicate a $`j`$-bit input/output. The
 $`l`$-bit input are called the logical bits, the other $`(n-k)`$-bit
@@ -422,6 +424,8 @@ bits of the last $`t`$ time slices $`i=N+1,N+2,\ldots N+t`$ equal to
 $`l_{i}=0_{k}`$, where $`t`$ is a free parameter independent of $`N`$.
 The rate of the code is thus $`k/n+O(1/N)`$.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-2.svg)
+
 Fig. 2: Circuit diagram of a convolutional encoder with seed
 transformation $`U`$.
 
@@ -470,6 +474,8 @@ code can also be specified by the recursion relation
 \displaystyle= \displaystyle f_{0}l_{i}+\sum_{j=1}^{m}(f_{j}+f_{0}q_{j})w_{i-1}^{j}.
 ```
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-3.svg)
+
 Fig. 3: Representation of convolutional encoder as a linear filter. The
 labels $`f`$ and $`q`$ take value $`0`$ and $`1`$ and indicate
 respectively the absence or presence of the associated wire. Although
@@ -510,6 +516,10 @@ whether $`f_{m}=1`$ or $`q_{m}=1`$. In the former case
 $`\Sigma_{\text{P}}=(0,f_{0})`$ and $`\Sigma_{\text{M}}=(1\ 0_{m-1})`$
 while in the latter case $`\Sigma_{\text{P}}=(0,1)`$ and
 $`\Sigma_{\text{M}}=(0_{m})`$.
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-4.svg)
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-5.svg)
 
 Fig. 4: Seed transformation circuit for convolutional code of Fig 3.
 Top: Case $`f_{m}=1`$. Bottom: Case $`q_{m}=1`$. The labels $`f`$ and
@@ -1108,6 +1118,8 @@ The parity-check matrix $`H`$ of a quantum code with stabilizer set
 $`\{H_{1},\dots,H_{n-k}\}`$ is the binary matrix of size
 $`(n-k)\times 2n`$ with rows $`H_{1},\dots,H_{n-k}`$.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-6.svg)
+
 Fig. 5: Circuit representation of encoder $`(L:S)V=P`$. The operator
 $`P\in G_{n}`$ is a codeword (has trivial syndrome) if and only if
 $`S\in\{I,Z\}^{n-k}`$.
@@ -1383,9 +1395,13 @@ $`|0_{k}\rangle`$ state, where $`t`$ is a free parameter independent of
 $`N`$. The rate of the code is thus $`kN/(n(N+t)+m)`$ which is of the
 form $`k/n+O(1/N)`$ for fixed $`t`$.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-7.svg)
+
 Fig. 6: Circuit diagram of a quantum convolutional encoder with seed
 transformation $`U`$. The superscript indicating the number of qubits
 per wire are omitted for clarity, and can be found on Fig. 7.
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-8.svg)
 
 Fig. 7: Seed transformation circuit.
 
@@ -1562,6 +1578,8 @@ represents the trivial fact that $`(I:I:I)U=(II:I)`$. The edge from
 $`Y`$ to $`I`$ labeled $`(Y,XZ)`$ represents the transformation
 $`(Y:Y:I)U=(XZ:I)`$, and so on.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-9.svg)
+
 Fig. 8: Seed transformation for an $`n=1`$, $`k=1`$, and $`m=1`$ quantum
 convolutional code. It corresponds to a unitary transform which maps
 $`|a\rangle\otimes|b\rangle\otimes|c\rangle`$ to
@@ -1569,6 +1587,8 @@ $`|a\rangle\otimes|a+b\rangle|a+b+c\rangle`$ for $`a,b,c\in\{0,1\}`$.
 Therefore the seed transformation $`U`$ acts as follows on the $`Z_{i}`$
 and $`X_{i}`$:
 $`Z_{1}U=(Z,I,I)U=(Z,I,I),X_{1}U=(X,X,X),Z_{2}U=(Z,Z,I),X_{2}U=(I,X,X),Z_{3}U=(I,Z,Z),X_{3}U=(I,I,X).`$
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-10.svg)
 
 Fig. 9: State diagram for the seed transformation shown at Fig. 8.
 
@@ -1761,6 +1781,8 @@ that is the product of the rates of the inner code and the outer code.
 A serial quantum turbo-code is obtained from this interleaved
 concatenation scheme by choosing $`V^{\rm Out}`$ and $`V^{\rm In}`$ as
 quantum convolutional encoders.
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-11.svg)
 
 Fig. 10: Circuit diagram for a turbo encoder.
 
@@ -2260,6 +2282,8 @@ $`\mathbf{P}(P_{i}|S^{x})`$
 
 ### V-B Turbo decoder
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-12.svg)
+
 Fig. 11: Information flow in the iterative turbo decoding procedure.
 
 A turbo-code is built from the interleaved serial concatenation of two
@@ -2460,6 +2484,8 @@ $`p_{th}\approx 0.048`$. It should also be noted that this improved
 threshold is achieved with a smaller block size than that used for the
 LDPC in \[28\]; a larger block should further improve this result.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-13.svg)
+
 Fig. 12: WER vs depolarizing probability $`p`$ for the quantum
 turbo-code obtained from the concatenation of the convolutional code
 with seed transformation $`U_{(3,1,3)}`$ with itself, for different
@@ -2467,12 +2493,16 @@ number of encoded qubits $`K`$. Each constituent convolutional code has
 $`m=3`$ qubits of memory and have rate $`\frac{1}{3}`$, so the rate of
 the turbo-code is $`\frac{1}{9}`$.
 
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-14.svg)
+
 Fig. 13: WER vs depolarizing probability $`p`$ for the quantum
 turbo-code obtained from the concatenation of the convolutional code
 with seed transformation $`U_{(3,1,4)}`$ with itself, for different
 number of encoded qubits $`K`$. Each constituent convolutional code has
 $`m=4`$ qubits of memory and have rate $`\frac{1}{3}`$, so the rate of
 the turbo-code is $`\frac{1}{9}`$.
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-15.svg)
 
 Fig. 14: WER vs depolarizing probability $`p`$ for the quantum
 turbo-code obtained from the concatenation of the convolutional code
@@ -2492,6 +2522,8 @@ effectiveness of the error suppression below that threshold. This
 conclusion is somewhat supported by Fig. 15 where the WER is plotted for
 a variety of memory configurations. In all cases, the slope of the WER
 increases with the memory size.
+
+![](arxiv-0712-2888v2--cae2a62f2cfd.figures/figure-16.svg)
 
 Fig. 15: WER vs depolarizing probability $`p`$ for a quantum turbo-code
 encoding $`K=100`$ qubits and rate $`\frac{1}{9}`$ with different memory
