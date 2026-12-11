@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5900 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5901 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-10T06:38:00+00:00 | arxiv:2612.16217v1 | [Uncertainty as an Underconstrained Axis in Lossy Compression](papers/arxiv-2612-16217v1--bcee03e1d8a8.md)                                                                           | arxiv  |
 | 2026-12-10T00:29:01+00:00 | arxiv:2612.15931v1 | [How to Train a Frontier LLM-based ASR Model](papers/arxiv-2612-15931v1--3b6b23cce225.md)                                                                                            | arxiv  |
 | 2026-12-09T04:48:02+00:00 | arxiv:2612.14327v1 | [A Transfer Learning Framework for Cross-Lingual Visual Speech Recognition with Script-Aware Transliteration](papers/arxiv-2612-14327v1--4cb9217d46a2.md)                            | arxiv  |
 | 2026-12-09T01:21:32+00:00 | arxiv:2612.14149v1 | [$\\text{TSA}^2$: Trustworthy Speech AI for Traffic Stop Analysis](papers/arxiv-2612-14149v1--9d9b3f24514c.md)                                                                       | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 5900 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-02T23:21:47+00:00 | arxiv:2612.04743v1 | [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](papers/arxiv-2612-04743v1--94776af9b562.md)                                                                         | arxiv  |
 | 2026-12-02T14:55:08+00:00 | arxiv:2612.03953v1 | [Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning](papers/arxiv-2612-03953v1--3728d5f2e632.md)                                       | arxiv  |
 | 2026-12-01T16:01:35+00:00 | arxiv:2612.02114v1 | [Tiny Malaysian Speech-to-Text](papers/arxiv-2612-02114v1--cfc4c973fbaf.md)                                                                                                          | arxiv  |
-| 2026-12-01T15:26:45+00:00 | arxiv:2612.02025v1 | [SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting](papers/arxiv-2612-02025v1--86c89cb346da.md)                                              | arxiv  |
 
 <!-- papers-index:end -->
 
