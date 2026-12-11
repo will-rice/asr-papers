@@ -172,6 +172,8 @@ energy-based model, which can be computed as
 Z_{\bm{\mathbf{\theta}}}(\bm{\mathbf{X}})=\sum_{y}P(\bm{\mathbf{y}}|\bm{\mathbf{X}})\exp\big(-E_{\bm{\mathbf{\theta}}}(\bm{\mathbf{X}},\bm{\mathbf{y}})\big).\vskip-4.62497pt \tag{3}
 ```
 
+![](arxiv-2103-14152--ecaaba6eb3e4.figures/figure-1.svg)
+
 Figure 1: Schematic of a residual energy-based model (R-EBM) for an
 end-to-end ASR model. The baseline auto-regressive model is fixed during
 R-EBM training.
@@ -440,6 +442,10 @@ but R-EBMs can furthur boost confidence estimation significantly.
 
 ### 5.1 Relative Improvement by Utterance Length
 
+![](arxiv-2103-14152--ecaaba6eb3e4.figures/figure-2.svg)
+
+![](arxiv-2103-14152--ecaaba6eb3e4.figures/figure-3.svg)
+
 Figure 2: WERR with respect to the number of words in reference
 sequences. Left is the WERR of joint over 1-best and right is the WERR
 of oracle over 1-best. 32-best hypotheses are used.
@@ -453,6 +459,10 @@ short utterances (1-8 words in reference). We hypothesise that R-EBMs
 may need more global context information to give a higher WER reduction.
 
 ### 5.2 Distribution Matching
+
+![](arxiv-2103-14152--ecaaba6eb3e4.figures/figure-4.svg)
+
+![](arxiv-2103-14152--ecaaba6eb3e4.figures/figure-5.svg)
 
 Figure 3: Density plot of log-probability scores using the baseline
 model (left) and the joint model (right) on test-other set.

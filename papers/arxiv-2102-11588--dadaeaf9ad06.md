@@ -180,12 +180,16 @@ human face in the dataset. The video tracker’s output probability is
 denoted as
 $`z_{\text{V},t}^{(i,j)}=p(\zeta_{i,j}|\boldsymbol{\mathrm{X}}_{\text{V},t})`$.
 
+![](arxiv-2102-11588--dadaeaf9ad06.figures/figure-2.svg)
+
 Figure 2: High-level overview of the proposed data fusion framework. The
 acoustic and visual inputs $`\boldsymbol{\mathrm{X}}_{\text{A},t}`$ and
 $`\boldsymbol{\mathrm{X}}_{\text{V},t}`$ are first processed via
 unimodal trackers and then combined in a dedicated fusion network,
 producing a grid of speaker presence probabilities
 $`\boldsymbol{\mathrm{Y}}_{t}`$ as output.
+
+![](arxiv-2102-11588--dadaeaf9ad06.figures/figure-3.svg)
 
 Figure 3: Architecture of the acoustic and visual DSW estimation
 networks, taking as input the observations
@@ -265,9 +269,15 @@ In this section, we define the experimental settings and metrics¹¹ 1 A
 Python implementation of all algorithms described in this paper is
 publicly available at https://github.com/rub-ksv/spatial-stream-weights.
 
+![](arxiv-2102-11588--dadaeaf9ad06.figures/figure-4.svg)
+
 (a) Audio Baseline
 
+![](arxiv-2102-11588--dadaeaf9ad06.figures/figure-5.svg)
+
 (b) Spatially invariant DSWs
+
+![](arxiv-2102-11588--dadaeaf9ad06.figures/figure-6.svg)
 
 (c) Weighted Fusion
 
