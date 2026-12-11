@@ -100,6 +100,8 @@ end-to-end training method, overcomes these limitations by using a
 single output layer to generate the transcriptions of an unlimited
 number of speakers in one decoding process.
 
+![](arxiv-2305-13716--afcd57cab3ad.figures/figure-1.svg)
+
 Figure 1: The architecture of our proposed method (BA-SOT) is shown on
 the left. And the right part of this figure shows an example of the
 different labels used during training and the corresponding audio
@@ -164,7 +166,7 @@ The SCD task predicts sentence boundaries for each token. This allows
 the ASR decoder blocks to focus on contextual information, while the SCD
 blocks can capture speaker knowledge individually.
 
-![](arxiv-2305-13716--afcd57cab3ad.figures/figure-1.webp)
+![](arxiv-2305-13716--afcd57cab3ad.figures/figure-2.webp)
 
 Figure 2: The attention map displays the expected trends of the
 attention score in both non-overlapping and overlapping scenarios, with
@@ -405,7 +407,7 @@ clear. This improvement is achieved through the use of the BC loss,
 which helps the attention not only accelerate the convergence speed of
 the model but also enhance the attention accuracy of the label boundary
 
-![](arxiv-2305-13716--afcd57cab3ad.figures/figure-2.webp)
+![](arxiv-2305-13716--afcd57cab3ad.figures/figure-3.webp)
 
 Figure 3: The figure displays the attention map for the audio segment
 R8002_M8003_MS803-0015074-0015579 in the AliMeeting corpus. The red
@@ -421,6 +423,8 @@ positions with higher precision, UD-CER can equal CER. The trends of CER
 and UD-CER in Table 1 and Figure 4 are similar, with UD-CER showing more
 significant improvement than CER. This suggests that our proposed method
 can more accurately predict speaker change positions.
+
+![](arxiv-2305-13716--afcd57cab3ad.figures/figure-4.svg)
 
 Figure 4: A example of decoding result. The red \*\*\* indicates a
 delete or insert error. The output of BA-SOT is reformatted to SOT

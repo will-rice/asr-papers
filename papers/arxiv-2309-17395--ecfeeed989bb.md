@@ -197,6 +197,8 @@ throughout training. It performs pseudo-labeling on unlabeled data
 continuously during training and only requires a single model to perform
 all three tasks.
 
+![](arxiv-2309-17395--ecfeeed989bb.figures/figure-1.svg)
+
 Figure 1: AV-CPL trains jointly on labeled and unlabeled videos while
 continuously generating pseudo-labels (PL)s on unlabeled videos. The
 parameters of the model generating PLs, $`\theta_{T-\Delta}`$, are
