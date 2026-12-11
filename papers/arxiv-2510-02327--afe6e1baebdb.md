@@ -99,6 +99,8 @@ Figure 1: Performance on MT-Bench vs. latency. KAME bridges the gap
 between low-latency, end-to-end S2S models (e.g., Moshi) and
 high-quality, cascaded systems (e.g., Unmute).
 
+![](arxiv-2510-02327--afe6e1baebdb.figures/figure-2.svg)
+
 Figure 2: Proposed architecture for next-token generation.
 
 To bridge the gap between these paradigms, we introduce a novel hybrid
@@ -185,6 +187,8 @@ length and frequency. This can cause outputs from consecutive calls to
 overlap. To resolve this, we prioritize the most recent response, as it
 is generated from a longer, more complete user transcript and is
 therefore expected to be the most informative.
+
+![](arxiv-2510-02327--afe6e1baebdb.figures/figure-3.svg)
 
 Figure 3: An example of generating simulated oracle texts from a
 recorded conversation. As more of the user’s input utterance (top) is

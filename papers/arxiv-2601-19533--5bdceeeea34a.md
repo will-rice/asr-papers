@@ -92,6 +92,8 @@ token modeling for SE and multitask speech processing beyond generation
 and recognition, demonstrating the applicability of discrete token
 modeling beyond generation and recognition tasks.
 
+![](arxiv-2601-19533--5bdceeeea34a.figures/figure-1.svg)
+
 Figure 1: Overview of SLM-SS. (a) Encodec quantizes single-speaker audio
 into multi-codebook sequences then merges them using SOT. (b) AED model
 predicts the zero-order codebook sequence. (c) NAR model sequentially
@@ -339,6 +341,8 @@ ones. This sharply increases training difficulty and computational cost,
 significantly slowing convergence. After comprehensive consideration of
 training costs and reconstruction quality, we ultimately selected the
 top 8 codebooks for modeling.
+
+![](arxiv-2601-19533--5bdceeeea34a.figures/figure-2.svg)
 
 Figure 2: Variation of WER and LPS with Codebooks.
 
