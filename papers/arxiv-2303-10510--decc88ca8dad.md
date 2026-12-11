@@ -226,6 +226,8 @@ first need to find the most accurate transcript $`Y_{U}^{\prime}`$ from
 $`\bm{Y}_{U}`$. In this step, a new metric ‘relative error rate’ is
 proposed.
 
+![](arxiv-2303-10510--decc88ca8dad.figures/figure-1.svg)
+
 Figure 1: Semi-supervised learning annotation pipeline
 
 For each unlabeled audio file $`x_{u}(i)`$ and associate transcript

@@ -818,11 +818,19 @@ see 3(c) and 3(d).
 The triggers are best injected in the most active area with the least
 common polarity.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-6.svg)
+
 (a)
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-7.svg)
 
 (b)
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-8.svg)
+
 (c)
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-9.svg)
 
 (d)
 
@@ -862,6 +870,8 @@ high accuracy. Particularly, when $`\gamma`$ is small, no degradation in
 clean accuracy is observed. However, as $`\gamma`$ increases, there is a
 noticeable decline in clean accuracy, as shown in Figure 4 and other
 datasets.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-10.svg)
 
 Figure 4: ASR and clean accuracy degradation of dynamic triggers. Dashed
 lines represent the ASR, and solid lines represent the clean accuracy.
@@ -981,19 +991,35 @@ much lower in neuromorphic data than in the regular data tested in
 \[20\]. For example, in the CIFAR-10 dataset, the mean entropy is
 approximately one, while in neuromorphic data, it is around 0.01.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-11.svg)
+
 (a) Static N-MNIST
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-12.svg)
 
 (b) Dynamic N-MNIST
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-13.svg)
+
 (c) Static CIFAR10-DVS
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-14.svg)
 
 (d) Dynamic CIFAR10-DVS
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-15.svg)
+
 (e) Static Gesture
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-16.svg)
 
 (f) Dynamic Gesture
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-17.svg)
+
 (g) Static Caltech
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-18.svg)
 
 (h) Dynamic Caltech
 
@@ -1086,11 +1112,19 @@ can inject a moving backdoor, which is not possible in a single image.
 According to our experimental results shown in 6(b), we consider that
 fine-pruning may fail to reduce the effect of moving triggers.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-19.svg)
+
 (a) Static
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-20.svg)
 
 (b) Moving
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-21.svg)
+
 (c) Smart
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-22.svg)
 
 (d) Dynamic
 
@@ -1162,7 +1196,11 @@ achieving 79% ASR. After fine-pruning, clean accuracy is 90%, and ASR is
 settings, achieving 68% clean accuracy and 100% ASR before fine-pruning
 and 67% clean accuracy and 100% ASR after fine-pruning.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-23.svg)
+
 (a) Static
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-24.svg)
 
 (b) Moving
 
@@ -1307,7 +1345,11 @@ and N-Caltech101 are more tolerable to input perturbations.
 Modifications in simpler datasets, such as N-MNIST, significantly change
 the image’s overall structure, achieving a lower SSIM.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-25.svg)
+
 (a) Static and moving triggers.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-26.svg)
 
 (b) Dynamic triggers.
 
@@ -1347,15 +1389,15 @@ indistinguishable from the clean sample. Although SSIM has been
 previously used for comparing images, we require more robust metrics to
 compare neuromorphic data.
 
-![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-6.webp)
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-27.webp)
 
 (a) Clean.
 
-![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-7.webp)
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-28.webp)
 
 (b) Static trigger.
 
-![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-8.webp)
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-29.webp)
 
 (c) Dynamic trigger.
 
@@ -1861,17 +1903,29 @@ Table II: Baseline training results for different datasets.
 In Figure 10 and Figure 11, we provide results for static backdoors and
 moving backdoors, respectively.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-30.svg)
+
 (a) Bottom-right static backdoor.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-31.svg)
+
 (b) Middle static backdoor.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-32.svg)
 
 (c) Top-left static backdoor.
 
 Figure 10: ASR of static triggers.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-33.svg)
+
 (a) Bottom-right moving backdoor
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-34.svg)
+
 (b) Middle moving backdoor
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-35.svg)
 
 (c) Top-left moving backdoor
 
@@ -1883,9 +1937,15 @@ The clean accuracy degradation after the static attack in the
 bottom-right corner is shown in 12(a) and for the middle trigger in
 12(b). Lastly, the degradation in the top-left corner is shown in 12(c).
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-36.svg)
+
 (a) Bottom-right static backdoor
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-37.svg)
+
 (b) Middle static backdoor
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-38.svg)
 
 (c) Top-left static backdoor
 
@@ -1897,9 +1957,15 @@ The clean accuracy degradation after the moving attack in the
 bottom-right corner is shown in 13(a) and for the middle trigger in
 13(b). Lastly, the degradation in the top-left corner is shown in 13(c).
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-39.svg)
+
 (a) Bottom-right moving backdoor
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-40.svg)
+
 (b) Middle moving backdoor
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-41.svg)
 
 (c) Top-left moving backdoor
 
@@ -1913,14 +1979,22 @@ active area and the least active trigger, see 14(b). For the most active
 triggers in the most and least active areas, see 15(a) and 15(b),
 respectively.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-42.svg)
+
 (a) Most active area and least active trigger.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-43.svg)
 
 (b) Least active area and least active trigger.
 
 Figure 14: Clean accuracy degradation of the smart trigger in different
 settings.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-44.svg)
+
 (a) Most active area and most active trigger.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-45.svg)
 
 (b) Most active area and most active trigger.
 
@@ -1932,19 +2006,35 @@ settings.
 Figure 16shows the normalized entropy for moving and smart triggers on
 different datasets.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-46.svg)
+
 (a) Moving N-MNIST
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-47.svg)
 
 (b) Moving CIFAR10-DVS
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-48.svg)
+
 (c) Moving Gesture
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-49.svg)
 
 (d) Moving Caltech
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-50.svg)
+
 (e) Smart N-MNIST
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-51.svg)
 
 (f) Smart CIFAR10-DVS
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-52.svg)
+
 (g) Smart Gesture
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-53.svg)
 
 (h) Smart Caltech
 
@@ -1955,11 +2045,19 @@ Figure 16: Normalized entropy of different triggers and datasets.
 Figure 17shows additional experimentation solely on pruning—without
 retraining for a few epochs on different trigger types and datasets.
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-54.svg)
+
 (a) Pruning static
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-55.svg)
 
 (b) Pruning moving
 
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-56.svg)
+
 (c) Pruning smart
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-57.svg)
 
 (d) Pruning dynamic
 
@@ -1971,6 +2069,8 @@ CIFAR10-DVS, green to the DVS128-Gesture, and red to N-Caltech101.
 ### A-J Additional Experimentation on SSIM
 
 Figure 18shows SSIM for smart triggers.
+
+![](arxiv-2302-06279--fcabb7bbcfc8.figures/figure-58.svg)
 
 Figure 18: SSIM of smart triggers.
 
