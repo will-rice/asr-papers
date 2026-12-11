@@ -151,6 +151,8 @@ speakers normally have more English words in their utterances, while
 Malaysian speakers are more likely to converse with utterances dominated
 by Mandarin.
 
+![](arxiv-1806-06200--d36bfbdfb9ce.figures/figure-1.svg)
+
 Figure 1: Distribution of speakers versus Mandarin occurrence rates per
 speaker for the overall SEAME data. Each bar’s statistics come from the
 $`\pm 0.05`$ range of the corresponding data on the horizontal axis.
@@ -383,13 +385,13 @@ hours of data), both two methods make improved results compared with the
 baseline system. These mean the poorly transcribed data lies in
 $`[7,14]`$ hours.
 
-![](arxiv-1806-06200--d36bfbdfb9ce.figures/figure-1.webp)
+![](arxiv-1806-06200--d36bfbdfb9ce.figures/figure-2.webp)
 
 Figure 3: WER (%) results of the lattice supervision based LF-MMI
 semi-supervised training on $`eval_{man}`$ set using the acoustic data,
 whose WMER (%) is over the specified threshold, as unsupervised data.
 
-![](arxiv-1806-06200--d36bfbdfb9ce.figures/figure-2.webp)
+![](arxiv-1806-06200--d36bfbdfb9ce.figures/figure-3.webp)
 
 Figure 4: WER(%) results of the lattice supervision based LF-MMI
 semi-supervised training on $`eval_{sge}`$ set using the acoustic data,
