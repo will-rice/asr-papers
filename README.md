@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5904 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5906 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-11T21:37:24+00:00 | arxiv:2612.19422v1 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](papers/arxiv-2612-19422v1--120ffd18ffa0.md)                          | arxiv  |
+| 2026-12-11T17:32:40+00:00 | arxiv:2612.19230v1 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](papers/arxiv-2612-19230v1--b8af2e4bbc30.md)                                                                       | arxiv  |
 | 2026-12-10T21:06:08+00:00 | arxiv:2612.17670v1 | [UruBots RoboCup@Home 2027 Team Description Paper](papers/arxiv-2612-17670v1--eb147aad4c80.md)                                                                                       | arxiv  |
 | 2026-12-10T16:43:37+00:00 | arxiv:2612.17066v1 | [Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention](papers/arxiv-2612-17066v1--7a44a983952c.md)                                 | arxiv  |
 | 2026-12-10T06:38:00+00:00 | arxiv:2612.16217v1 | [Uncertainty as an Underconstrained Axis in Lossy Compression](papers/arxiv-2612-16217v1--bcee03e1d8a8.md)                                                                           | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 5904 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-03T10:17:30+00:00 | arxiv:2612.05410v1 | [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](papers/arxiv-2612-05410v1--41ae1f624a49.md)                                        | arxiv  |
 | 2026-12-03T09:07:58+00:00 | arxiv:2612.05293v1 | [Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning](papers/arxiv-2612-05293v1--93d0ac9f967e.md)                                 | arxiv  |
 | 2026-12-03T08:34:04+00:00 | arxiv:2612.05245v1 | [Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training](papers/arxiv-2612-05245v1--7f12d4c99c49.md)                                                       | arxiv  |
-| 2026-12-03T07:06:47+00:00 | arxiv:2612.05123v1 | [EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation](papers/arxiv-2612-05123v1--555a718e564e.md)                                  | arxiv  |
-| 2026-12-02T23:21:47+00:00 | arxiv:2612.04743v1 | [FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition](papers/arxiv-2612-04743v1--94776af9b562.md)                                                                         | arxiv  |
 
 <!-- papers-index:end -->
 
