@@ -9,10 +9,14 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5906 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5911 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-14T02:06:59+00:00 | arxiv:2612.21339v1 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](papers/arxiv-2612-21339v1--4e14adad493f.md)                                       | arxiv  |
+| 2026-12-14T02:06:10+00:00 | arxiv:2612.21337v1 | [Vidi3: Toward Fine-grained Perception for Video Understanding and Creation](papers/arxiv-2612-21337v1--72a0fefadf95.md)                                                             | arxiv  |
+| 2026-12-13T06:53:31+00:00 | arxiv:2612.20486v1 | [RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement](papers/arxiv-2612-20486v1--df0e0f6ebaba.md)                                                          | arxiv  |
+| 2026-12-12T18:32:10+00:00 | arxiv:2612.20173v1 | [Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](papers/arxiv-2612-20173v1--7c716554c7f3.md)                                                                                      | arxiv  |
 | 2026-12-11T21:37:24+00:00 | arxiv:2612.19422v1 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](papers/arxiv-2612-19422v1--120ffd18ffa0.md)                          | arxiv  |
 | 2026-12-11T17:32:40+00:00 | arxiv:2612.19230v1 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](papers/arxiv-2612-19230v1--b8af2e4bbc30.md)                                                                       | arxiv  |
 | 2026-12-10T21:06:08+00:00 | arxiv:2612.17670v1 | [UruBots RoboCup@Home 2027 Team Description Paper](papers/arxiv-2612-17670v1--eb147aad4c80.md)                                                                                       | arxiv  |
@@ -39,10 +43,6 @@ The 30 most recent of 5906 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                                | arxiv  |
 | 2026-12-04T11:40:00+00:00 | arxiv:2612.07338v1 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](papers/arxiv-2612-07338v1--69067d146ea5.md)                                          | arxiv  |
 | 2026-12-03T19:35:47+00:00 | arxiv:2612.06464v1 | [AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study](papers/arxiv-2612-06464v1--980d82d21c8a.md) | arxiv  |
-| 2026-12-03T12:14:44+00:00 | arxiv:2612.05562v1 | [REMAIN: Remembering Past the Context in Streaming Egocentric Video](papers/arxiv-2612-05562v1--2f2f8ba8a759.md)                                                                     | arxiv  |
-| 2026-12-03T10:17:30+00:00 | arxiv:2612.05410v1 | [Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech](papers/arxiv-2612-05410v1--41ae1f624a49.md)                                        | arxiv  |
-| 2026-12-03T09:07:58+00:00 | arxiv:2612.05293v1 | [Listen, Then Resynthesize: Streaming Target Speaker Extraction with Target-Aware Semantic Conditioning](papers/arxiv-2612-05293v1--93d0ac9f967e.md)                                 | arxiv  |
-| 2026-12-03T08:34:04+00:00 | arxiv:2612.05245v1 | [Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training](papers/arxiv-2612-05245v1--7f12d4c99c49.md)                                                       | arxiv  |
 
 <!-- papers-index:end -->
 
