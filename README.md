@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5913 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5916 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                  | Source |
 | ------------------------- | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-16T23:53:16+00:00 | arxiv:2612.27663v1 | [Streaming Contextual Biasing for On-Device Speech LLMs](papers/arxiv-2612-27663v1--c5b86b9adabd.md)                                                                   | arxiv  |
+| 2026-12-16T20:26:42+00:00 | arxiv:2612.27501v1 | [Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons](papers/arxiv-2612-27501v1--9db480633f9c.md)                | arxiv  |
+| 2026-12-16T13:03:05+00:00 | arxiv:2612.26525v1 | [A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR](papers/arxiv-2612-26525v1--06aaeedaf3ac.md)                                               | arxiv  |
 | 2026-12-15T13:25:00+00:00 | arxiv:2612.24460v1 | [Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters](papers/arxiv-2612-24460v1--8e49aa17fe5b.md)                                               | arxiv  |
 | 2026-12-14T02:06:59+00:00 | arxiv:2612.21339v1 | [Combining Linguistic Priors and Semantic Constraints for Low-Resource Swahili Speech Recognition](papers/arxiv-2612-21339v1--4e14adad493f.md)                         | arxiv  |
 | 2026-12-14T02:06:10+00:00 | arxiv:2612.21337v1 | [Vidi3: Toward Fine-grained Perception for Video Understanding and Creation](papers/arxiv-2612-21337v1--72a0fefadf95.md)                                               | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 5913 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-07T08:13:50+00:00 | arxiv:2612.10578v1 | [Lightweight Structured Chain-of-Thought Learning for Low-Resource Taiwanese Hokkien ASR](papers/arxiv-2612-10578v1--f428e47aa76d.md)                                  | arxiv  |
 | 2026-12-07T07:26:32+00:00 | arxiv:2612.10498v1 | [Continual Multilingual Automatic Speech Recognition Expansion via Identity-Guided Acoustic Modulation](papers/arxiv-2612-10498v1--ac4c1b1f7fcb.md)                    | arxiv  |
 | 2026-12-07T01:08:11+00:00 | arxiv:2612.10157v1 | [Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition](papers/arxiv-2612-10157v1--513dd2c34b65.md)                                             | arxiv  |
-| 2026-12-04T15:23:16+00:00 | arxiv:2612.07640v1 | [The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption](papers/arxiv-2612-07640v1--be5894681ff5.md)                   | arxiv  |
-| 2026-12-04T15:00:56+00:00 | arxiv:2612.07608v1 | [How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](papers/arxiv-2612-07608v1--b6a5ced72edc.md)                                  | arxiv  |
-| 2026-12-04T11:40:00+00:00 | arxiv:2612.07338v1 | [Neural Microphone-Beamforming Fusion for Array-Agnostic Speech Enhancement with Smart Glasses](papers/arxiv-2612-07338v1--69067d146ea5.md)                            | arxiv  |
 
 <!-- papers-index:end -->
 
