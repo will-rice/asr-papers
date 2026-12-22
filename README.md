@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5920 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5922 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-18T15:36:38+00:00 | arxiv:2612.30986v1 | [Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents](https://arxiv.org/abs/2612.30986v1)                                                        | arxiv  |
+| 2026-12-18T10:50:52+00:00 | arxiv:2612.30496v1 | [The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists](papers/arxiv-2612-30496v1--7d2dbdd786b6.md)                                            | arxiv  |
 | 2026-12-17T17:08:25+00:00 | arxiv:2612.29162v1 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](papers/arxiv-2612-29162v1--1db79d4543af.md) | arxiv  |
 | 2026-12-17T16:39:46+00:00 | arxiv:2612.29100v1 | [Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](papers/arxiv-2612-29100v1--c889d1e8c9a0.md)                            | arxiv  |
 | 2026-12-17T15:18:03+00:00 | arxiv:2612.28904v1 | [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](papers/arxiv-2612-28904v1--bbd2c7e13755.md)                                                    | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 5920 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-08T03:51:56+00:00 | arxiv:2612.12426v1 | [Does Bias Jump at the Modality Boundary in LLM-based ASR?](papers/arxiv-2612-12426v1--67470ea6173c.md)                                                                  | arxiv  |
 | 2026-12-08T00:24:34+00:00 | arxiv:2612.12241v1 | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](papers/arxiv-2612-12241v1--854473d7afbd.md)                                                           | arxiv  |
 | 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                 | arxiv  |
-| 2026-12-07T14:31:11+00:00 | arxiv:2612.11193v1 | [Adversarial Vulnerabilities of Neural Audio Codecs in Waveform Reconstruction and Downstream Tasks](papers/arxiv-2612-11193v1--e7db27e98853.md)                         | arxiv  |
-| 2026-12-07T08:32:57+00:00 | arxiv:2612.10604v1 | [Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs](papers/arxiv-2612-10604v1--e953d7629ed9.md)                                          | arxiv  |
 
 <!-- papers-index:end -->
 
