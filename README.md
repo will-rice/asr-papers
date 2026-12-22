@@ -13,7 +13,7 @@ The 30 most recent of 5922 papers. Every paper is listed in [papers.csv](papers.
 
 | Published                 | Identifier         | Title                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
-| 2026-12-18T15:36:38+00:00 | arxiv:2612.30986v1 | [Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents](https://arxiv.org/abs/2612.30986v1)                                                        | arxiv  |
+| 2026-12-18T15:36:38+00:00 | arxiv:2612.30986v1 | [Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents](papers/arxiv-2612-30986v1--995acd28a270.md)                                                | arxiv  |
 | 2026-12-18T10:50:52+00:00 | arxiv:2612.30496v1 | [The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists](papers/arxiv-2612-30496v1--7d2dbdd786b6.md)                                            | arxiv  |
 | 2026-12-17T17:08:25+00:00 | arxiv:2612.29162v1 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](papers/arxiv-2612-29162v1--1db79d4543af.md) | arxiv  |
 | 2026-12-17T16:39:46+00:00 | arxiv:2612.29100v1 | [Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](papers/arxiv-2612-29100v1--c889d1e8c9a0.md)                            | arxiv  |
