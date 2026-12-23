@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5922 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5925 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-21T06:40:19+00:00 | arxiv:2612.34134v1 | [SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models](papers/arxiv-2612-34134v1--2d13753723bf.md)                 | arxiv  |
+| 2026-12-20T15:19:21+00:00 | arxiv:2612.33382v1 | [TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech](papers/arxiv-2612-33382v1--ea8ea1b634df.md)                                     | arxiv  |
+| 2026-12-19T16:34:40+00:00 | arxiv:2612.32383v1 | [LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework](papers/arxiv-2612-32383v1--ae7b070b07ba.md)                                                      | arxiv  |
 | 2026-12-18T15:36:38+00:00 | arxiv:2612.30986v1 | [Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents](papers/arxiv-2612-30986v1--995acd28a270.md)                                                | arxiv  |
 | 2026-12-18T10:50:52+00:00 | arxiv:2612.30496v1 | [The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists](papers/arxiv-2612-30496v1--7d2dbdd786b6.md)                                            | arxiv  |
 | 2026-12-17T17:08:25+00:00 | arxiv:2612.29162v1 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](papers/arxiv-2612-29162v1--1db79d4543af.md) | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 5922 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-08T08:47:53+00:00 | arxiv:2612.12748v1 | [Beyond Intelligibility: Minute-Long Lip-to-Speech](papers/arxiv-2612-12748v1--3af8b4a421a2.md)                                                                          | arxiv  |
 | 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                    | arxiv  |
 | 2026-12-08T07:36:08+00:00 | arxiv:2612.12639v1 | [Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses](papers/arxiv-2612-12639v1--bb6dee3d52ed.md)                                     | arxiv  |
-| 2026-12-08T03:51:56+00:00 | arxiv:2612.12426v1 | [Does Bias Jump at the Modality Boundary in LLM-based ASR?](papers/arxiv-2612-12426v1--67470ea6173c.md)                                                                  | arxiv  |
-| 2026-12-08T00:24:34+00:00 | arxiv:2612.12241v1 | [Conversation FM: Tuning into Any Conversation in Acoustic Spaces](papers/arxiv-2612-12241v1--854473d7afbd.md)                                                           | arxiv  |
-| 2026-12-07T20:52:34+00:00 | arxiv:2612.12071v1 | [Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS](papers/arxiv-2612-12071v1--84bf4c561461.md)                 | arxiv  |
 
 <!-- papers-index:end -->
 
