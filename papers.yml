@@ -8,8 +8,8 @@ adapters:
     secret_env: null
     # Daily runs look back 8 days so a missed run never drops papers.
     lookback_days: 8
-    page_size: 200
-    max_pages: 10
+    page_size: 50
+    max_pages: 40
     max_results: 2000
     # Walk history back to arXiv's start, 365 days per nightly run.
     backfill_start: 1991-08-01
