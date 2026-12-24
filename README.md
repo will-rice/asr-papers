@@ -9,10 +9,13 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5925 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5928 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                    | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-22T15:16:12+00:00 | arxiv:2612.37259v1 | [An end-to-end speech accent recognition method based on hybrid CTC/attention transformer ASR](papers/arxiv-2612-37259v1--485f8fd6815b.md)                               | arxiv  |
+| 2026-12-22T15:08:19+00:00 | arxiv:2612.37240v1 | [dots.scribe Technical Report](papers/arxiv-2612-37240v1--93c5dbbbaf4d.md)                                                                                               | arxiv  |
+| 2026-12-22T09:16:02+00:00 | arxiv:2612.36607v1 | [Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent](papers/arxiv-2612-36607v1--00c854fd3bb9.md)                                                    | arxiv  |
 | 2026-12-21T06:40:19+00:00 | arxiv:2612.34134v1 | [SoK: Listen, Reason, Bypass -- Revisiting Audio CAPTCHA Security in the Era of Large Audio-Language Models](papers/arxiv-2612-34134v1--2d13753723bf.md)                 | arxiv  |
 | 2026-12-20T15:19:21+00:00 | arxiv:2612.33382v1 | [TS-Encoder: Target-Speaker-Aware Speech Encoding for Speech LLMs in Overlapping Speech](papers/arxiv-2612-33382v1--ea8ea1b634df.md)                                     | arxiv  |
 | 2026-12-19T16:34:40+00:00 | arxiv:2612.32383v1 | [LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework](papers/arxiv-2612-32383v1--ae7b070b07ba.md)                                                      | arxiv  |
@@ -40,9 +43,6 @@ The 30 most recent of 5925 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-08T19:01:54+00:00 | arxiv:2612.13859v1 | [A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels](papers/arxiv-2612-13859v1--a7fd85c3a0f0.md)                                  | arxiv  |
 | 2026-12-08T19:00:58+00:00 | arxiv:2612.13852v1 | [VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings](papers/arxiv-2612-13852v1--d3f3e9173692.md)   | arxiv  |
 | 2026-12-08T11:04:25+00:00 | arxiv:2612.12935v1 | [Syllable-based Tokenization Improves Robustness for Atypical Speech](papers/arxiv-2612-12935v1--8ef8a66eaf20.md)                                                        | arxiv  |
-| 2026-12-08T08:47:53+00:00 | arxiv:2612.12748v1 | [Beyond Intelligibility: Minute-Long Lip-to-Speech](papers/arxiv-2612-12748v1--3af8b4a421a2.md)                                                                          | arxiv  |
-| 2026-12-08T08:43:51+00:00 | arxiv:2612.12745v1 | [Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction](papers/arxiv-2612-12745v1--250fed253580.md)                    | arxiv  |
-| 2026-12-08T07:36:08+00:00 | arxiv:2612.12639v1 | [Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses](papers/arxiv-2612-12639v1--bb6dee3d52ed.md)                                     | arxiv  |
 
 <!-- papers-index:end -->
 
