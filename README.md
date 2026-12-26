@@ -9,10 +9,12 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5935 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5937 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                               | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-24T08:54:38+00:00 | arxiv:2612.40614v1 | [RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction](papers/arxiv-2612-40614v1--f7f1c74cbe6f.md)                         | arxiv  |
+| 2026-12-24T05:57:43+00:00 | arxiv:2612.40385v1 | [From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems](https://arxiv.org/abs/2612.40385v1)                               | arxiv  |
 | 2026-12-23T21:08:37+00:00 | arxiv:2612.39974v1 | [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](papers/arxiv-2612-39974v1--5abf770904de.md)                                                 | arxiv  |
 | 2026-12-23T20:39:29+00:00 | arxiv:2612.39947v1 | [Domain Robust, Fast, And Compact Neural Language Models](papers/arxiv-2612-39947v1--0edcf19e1e78.md)                                                                               | arxiv  |
 | 2026-12-23T17:37:18+00:00 | arxiv:2612.39586v1 | [Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping](papers/arxiv-2612-39586v1--88f47d163538.md)                                                      | arxiv  |
@@ -41,8 +43,6 @@ The 30 most recent of 5935 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-12T18:32:10+00:00 | arxiv:2612.20173v1 | [Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](papers/arxiv-2612-20173v1--7c716554c7f3.md)                                                                                     | arxiv  |
 | 2026-12-11T21:37:24+00:00 | arxiv:2612.19422v1 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](papers/arxiv-2612-19422v1--120ffd18ffa0.md)                         | arxiv  |
 | 2026-12-11T17:32:40+00:00 | arxiv:2612.19230v1 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](papers/arxiv-2612-19230v1--b8af2e4bbc30.md)                                                                      | arxiv  |
-| 2026-12-10T21:06:08+00:00 | arxiv:2612.17670v1 | [UruBots RoboCup@Home 2027 Team Description Paper](papers/arxiv-2612-17670v1--eb147aad4c80.md)                                                                                      | arxiv  |
-| 2026-12-10T16:43:37+00:00 | arxiv:2612.17066v1 | [Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention](papers/arxiv-2612-17066v1--7a44a983952c.md)                                | arxiv  |
 
 <!-- papers-index:end -->
 
