@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5937 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5938 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                               | Source |
 | ------------------------- | ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
+| 2026-12-25T07:54:42+00:00 | arxiv:2612.41905v1 | [Diversity-aware Sequential Speaker Enumeration for Efficient Hypothesis Clustering and Merging in Multi-talker ASR](papers/arxiv-2612-41905v1--8f4d0b410f24.md)                    | arxiv  |
 | 2026-12-24T08:54:38+00:00 | arxiv:2612.40614v1 | [RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction](papers/arxiv-2612-40614v1--f7f1c74cbe6f.md)                         | arxiv  |
 | 2026-12-24T05:57:43+00:00 | arxiv:2612.40385v1 | [From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems](papers/arxiv-2612-40385v1--545becbadb6d.md)                       | arxiv  |
 | 2026-12-23T21:08:37+00:00 | arxiv:2612.39974v1 | [SpeechReader: Text LLMs Understand, Edit, and Generate Speech without Ever Hearing It](papers/arxiv-2612-39974v1--5abf770904de.md)                                                 | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 5937 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-13T06:53:31+00:00 | arxiv:2612.20486v1 | [RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement](papers/arxiv-2612-20486v1--df0e0f6ebaba.md)                                                         | arxiv  |
 | 2026-12-12T18:32:10+00:00 | arxiv:2612.20173v1 | [Fine-Tuning Orpheus-3B for Tajik Speech Synthesis](papers/arxiv-2612-20173v1--7c716554c7f3.md)                                                                                     | arxiv  |
 | 2026-12-11T21:37:24+00:00 | arxiv:2612.19422v1 | [Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](papers/arxiv-2612-19422v1--120ffd18ffa0.md)                         | arxiv  |
-| 2026-12-11T17:32:40+00:00 | arxiv:2612.19230v1 | [cohere-transcribe-2.0: Robust speech recognition with timestamps](papers/arxiv-2612-19230v1--b8af2e4bbc30.md)                                                                      | arxiv  |
 
 <!-- papers-index:end -->
 
