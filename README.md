@@ -9,10 +9,11 @@ https://www.alphaxiv.org/shared/folder/019f5652-8aa6-7bce-8137-138c4bf4d89e
 
 # Papers
 
-The 30 most recent of 5949 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 5950 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier         | Title                                                                                                                                                                                | Source |
 | ------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ |
+| 2026-12-31T14:11:55+00:00 | arxiv:2612.50550v1 | [A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling](papers/arxiv-2612-50550v1--8888b1c6e856.md)                  | arxiv  |
 | 2026-12-29T06:20:35+00:00 | arxiv:2612.46020v1 | [ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition](papers/arxiv-2612-46020v1--9a54b806ccdd.md)             | arxiv  |
 | 2026-12-28T16:59:53+00:00 | arxiv:2612.45150v1 | [When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition](papers/arxiv-2612-45150v1--a0a949658cf7.md)                                       | arxiv  |
 | 2026-12-28T11:27:08+00:00 | arxiv:2612.44674v1 | [AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek](papers/arxiv-2612-44674v1--a81bdb51a9e1.md)                                                | arxiv  |
@@ -42,7 +43,6 @@ The 30 most recent of 5949 papers. Every paper is listed in [papers.csv](papers.
 | 2026-12-17T17:08:25+00:00 | arxiv:2612.29162v1 | [WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors](papers/arxiv-2612-29162v1--1db79d4543af.md)             | arxiv  |
 | 2026-12-17T16:39:46+00:00 | arxiv:2612.29100v1 | [Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing](papers/arxiv-2612-29100v1--c889d1e8c9a0.md)                                        | arxiv  |
 | 2026-12-17T15:18:03+00:00 | arxiv:2612.28904v1 | [Chao Phraya ASR: Open Thai and Isan Speech Recognition from Public Data](papers/arxiv-2612-28904v1--bbd2c7e13755.md)                                                                | arxiv  |
-| 2026-12-16T23:53:16+00:00 | arxiv:2612.27663v1 | [Streaming Contextual Biasing for On-Device Speech LLMs](papers/arxiv-2612-27663v1--c5b86b9adabd.md)                                                                                 | arxiv  |
 
 <!-- papers-index:end -->
 
